@@ -1,0 +1,3 @@
+El usuario podrá modificar los datos de su perfil.
+El usuario podrá actualizar la información de su perfil.
+El sistema deberá enviar un correo electrónico cuando se cambie la contraseña.

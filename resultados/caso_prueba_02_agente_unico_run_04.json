@@ -1,0 +1,56 @@
+{
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "arquitectura": "agente_unico",
+    "caso": "caso_prueba_02",
+    "run": 4,
+    "tiempo_ejecucion_segundos": 44.07,
+    "requisitos": [
+        {
+            "id": "R1",
+            "texto": "Todos los empleados podrán consultar los datos personales de los clientes.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": [
+                {
+                    "tipo": "ambigüedad",
+                    "descripcion": "La expresión 'consultar los datos personales de los clientes' no es medible y puede interpretarse de distintas formas."
+                }
+            ]
+        },
+        {
+            "id": "R2",
+            "texto": "Solo los responsables financieros podrán consultar los datos personales de los clientes.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": [
+                {
+                    "tipo": "ambigüedad",
+                    "descripcion": "La expresión 'consultar los datos personales de los clientes' no es medible y puede interpretarse de distintas formas."
+                }
+            ]
+        },
+        {
+            "id": "R3",
+            "texto": "El sistema deberá registrar cada acceso realizado a la información de los clientes.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": [
+                {
+                    "tipo": "incompleto",
+                    "descripcion": "Falta información sobre las condiciones de acceso y registro."
+                }
+            ]
+        }
+    ],
+    "problemas_entre_requisitos": [
+        {
+            "tipo": "contradicción",
+            "requisitos": [
+                "R1",
+                "R2"
+            ],
+            "descripcion": "Los requisitos R1 y R2 establecen condiciones incompatibles para el acceso a los datos personales de los clientes."
+        }
+    ]
+}

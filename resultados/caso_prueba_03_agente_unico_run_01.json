@@ -1,0 +1,56 @@
+{
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "arquitectura": "agente_unico",
+    "caso": "caso_prueba_03",
+    "run": 1,
+    "tiempo_ejecucion_segundos": 52.43,
+    "requisitos": [
+        {
+            "id": "R1",
+            "texto": "El usuario podrá modificar los datos de su perfil.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": [
+                {
+                    "tipo": "ambigüedad",
+                    "descripcion": "La expresión 'modificar los datos de su perfil' es vaga y no medible."
+                }
+            ]
+        },
+        {
+            "id": "R2",
+            "texto": "El usuario podrá actualizar la información de su perfil.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": [
+                {
+                    "tipo": "ambigüedad",
+                    "descripcion": "La expresión 'actualizar la información de su perfil' es vaga y no medible."
+                }
+            ]
+        },
+        {
+            "id": "R3",
+            "texto": "El sistema deberá enviar un correo electrónico cuando se cambie la contraseña.",
+            "tipo": "no funcional",
+            "categoria_no_funcional": "seguridad",
+            "problemas": [
+                {
+                    "tipo": "incompleto",
+                    "descripcion": "Falta información sobre el contenido del correo electrónico que se enviará."
+                }
+            ]
+        }
+    ],
+    "problemas_entre_requisitos": [
+        {
+            "tipo": "duplicidad",
+            "requisitos": [
+                "R1",
+                "R2"
+            ],
+            "descripcion": "Los requisitos R1 y R2 expresan la misma obligación de permitir que el usuario modifique o actualice su perfil."
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "arquitectura": "agente_unico",
+    "caso": "caso_prueba_02",
+    "run": 1,
+    "tiempo_ejecucion_segundos": 46.94,
+    "requisitos": [
+        {
+            "id": "R1",
+            "texto": "Todos los empleados podrán consultar los datos personales de los clientes.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": [
+                {
+                    "tipo": "ambigüedad",
+                    "descripcion": "La expresión 'consultar los datos personales de los clientes' no incluye un criterio medible para determinar quién es un empleado y quién no."
+                }
+            ]
+        },
+        {
+            "id": "R2",
+            "texto": "Solo los responsables financieros podrán consultar los datos personales de los clientes.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": [
+                {
+                    "tipo": "ambigüedad",
+                    "descripcion": "La expresión 'responsables financieros' no incluye un criterio medible para determinar quién es un responsable financiero y quién no."
+                }
+            ]
+        },
+        {
+            "id": "R3",
+            "texto": "El sistema deberá registrar cada acceso realizado a la información de los clientes.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": [
+                {
+                    "tipo": "ambigüedad",
+                    "descripcion": "La expresión 'registrar cada acceso' no incluye un criterio medible para determinar qué tipo de acceso es válido y qué no."
+                }
+            ]
+        }
+    ],
+    "problemas_entre_requisitos": [
+        {
+            "tipo": "contradicción",
+            "requisitos": [
+                "R1",
+                "R2"
+            ],
+            "descripcion": "Los requisitos R1 y R2 establecen condiciones incompatibles: todos los empleados pueden consultar los datos personales de los clientes, pero solo los responsables financieros pueden hacerlo."
+        }
+    ]
+}

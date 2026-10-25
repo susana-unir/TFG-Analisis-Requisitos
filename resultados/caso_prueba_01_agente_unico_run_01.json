@@ -1,0 +1,40 @@
+{
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "arquitectura": "agente_unico",
+    "caso": "caso",
+    "tiempo_ejecucion_segundos": 38.56,
+    "requisitos": [
+        {
+            "id": "R1",
+            "texto": "El usuario podrá iniciar sesión con su correo electrónico y contraseña",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": [
+                {
+                    "tipo": "ambigüedad",
+                    "descripcion": "La expresión \"rápidamente\" no incluye un criterio medible para determinar qué tipo de rendimiento se requiere"
+                }
+            ]
+        },
+        {
+            "id": "R2",
+            "texto": "El sistema deberá cargar rápidamente",
+            "tipo": "no funcional",
+            "categoria_no_funcional": "rendimiento",
+            "problemas": [
+                {
+                    "tipo": "ambigüedad",
+                    "descripcion": "La expresión \"rápidamente\" no incluye un criterio medible para determinar qué tipo de rendimiento se requiere"
+                }
+            ]
+        },
+        {
+            "id": "R3",
+            "texto": "El administrador podrá bloquear cuentas de usuario",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        }
+    ]
+}

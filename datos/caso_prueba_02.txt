@@ -1,0 +1,3 @@
+Todos los empleados podrán consultar los datos personales de los clientes.
+Solo los responsables financieros podrán consultar los datos personales de los clientes.
+El sistema deberá registrar cada acceso realizado a la información de los clientes.

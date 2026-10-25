@@ -1,0 +1,46 @@
+{
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "arquitectura": "agente_unico",
+    "caso": "caso_prueba_04",
+    "run": 1,
+    "tiempo_ejecucion_segundos": 47.83,
+    "requisitos": [
+        {
+            "id": "R1",
+            "texto": "El usuario podrá recuperar su contraseña",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": [
+                {
+                    "tipo": "ambigüedad",
+                    "descripcion": "La expresión 'recuperar su contraseña' no incluye un criterio medible para determinar si el sistema ha recuperado la contraseña correctamente"
+                }
+            ]
+        },
+        {
+            "id": "R2",
+            "texto": "El sistema deberá generar informes",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R3",
+            "texto": "El administrador podrá eliminar usuarios",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        }
+    ],
+    "problemas_entre_requisitos": [
+        {
+            "tipo": "duplicidad",
+            "requisitos": [
+                "R1",
+                "R3"
+            ],
+            "descripcion": "Los requisitos R1 y R3 expresan la misma obligación de permitir la recuperación de la contraseña, lo que puede generar condiciones incompatibles"
+        }
+    ]
+}

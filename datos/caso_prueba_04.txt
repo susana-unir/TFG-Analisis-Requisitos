@@ -1,0 +1,3 @@
+El usuario podrá recuperar su contraseña.
+El sistema deberá generar informes.
+El administrador podrá eliminar usuarios.

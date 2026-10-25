@@ -1,0 +1,3 @@
+El usuario podrá iniciar sesión con su correo electrónico y contraseña.
+El sistema deberá cargar rápidamente.
+El administrador podrá bloquear cuentas de usuario.
