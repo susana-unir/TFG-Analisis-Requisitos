@@ -1,0 +1,69 @@
+{
+    "caso": "caso_prueba_02",
+    "arquitectura": "multiagente",
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "run": 1,
+    "tiempo_ejecucion_segundos": 99.79,
+    "resultado": {
+        "requisitos": [
+            {
+                "id": "R1",
+                "texto": "Todos los empleados podrán consultar los datos personales de los clientes.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R1",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'consultar los datos personales de los clientes' no está claramente definida, ya que no se especifica quién es el responsable de realizar esta acción."
+                    }
+                ]
+            },
+            {
+                "id": "R2",
+                "texto": "Solo los responsables financieros podrán consultar los datos personales de los clientes.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R2",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'los responsables financieros' no está claramente definida, ya que no se especifica qué tipo de responsabilidad se refiere."
+                    }
+                ]
+            },
+            {
+                "id": "R3",
+                "texto": "El sistema deberá registrar cada acceso realizado a la información de los clientes.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "seguridad",
+                "problemas": [
+                    {
+                        "requisito": "R3",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué tipo de acceso se debe registrar (por ejemplo, si se trata de un acceso de lectura o de escritura)."
+                    }
+                ]
+            }
+        ],
+        "problemas_entre_requisitos": [
+            {
+                "tipo": "contradicción",
+                "requisitos": [
+                    "R1",
+                    "R2"
+                ],
+                "descripcion": "Los requisitos R1 y R2 no pueden cumplirse simultáneamente, ya que R1 permite a todos los empleados consultar los datos personales de los clientes, mientras que R2 solo permite a los responsables financieros hacerlo."
+            },
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R1",
+                    "R2"
+                ],
+                "descripcion": "Ambos requisitos expresan la misma obligación de consultar los datos personales de los clientes, pero con restricciones de acceso diferentes."
+            }
+        ]
+    }
+}

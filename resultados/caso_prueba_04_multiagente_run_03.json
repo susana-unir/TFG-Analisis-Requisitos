@@ -1,0 +1,61 @@
+{
+    "caso": "caso_prueba_04",
+    "arquitectura": "multiagente",
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "run": 3,
+    "tiempo_ejecucion_segundos": 69.31,
+    "resultado": {
+        "requisitos": [
+            {
+                "id": "R1",
+                "texto": "El usuario podrá recuperar su contraseña.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R1",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'recuperar su contraseña' no incluye criterios para medir su éxito o verificar su cumplimiento."
+                    }
+                ]
+            },
+            {
+                "id": "R2",
+                "texto": "El sistema deberá generar informes.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R2",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué tipo de informes se deben generar ni cómo se deben presentar."
+                    }
+                ]
+            },
+            {
+                "id": "R3",
+                "texto": "El administrador podrá eliminar usuarios.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R3",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué acciones exactamente puede realizar el administrador ni qué condiciones deben cumplirse para que se considere una acción exitosa."
+                    }
+                ]
+            }
+        ],
+        "problemas_entre_requisitos": [
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R1",
+                    "R3"
+                ],
+                "descripcion": "Ambos requisitos expresan la misma obligación de que un administrador pueda realizar una acción sobre usuarios."
+            }
+        ]
+    }
+}

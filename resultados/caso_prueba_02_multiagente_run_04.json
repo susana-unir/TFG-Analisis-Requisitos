@@ -1,0 +1,52 @@
+{
+    "caso": "caso_prueba_02",
+    "arquitectura": "multiagente",
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "run": 4,
+    "tiempo_ejecucion_segundos": 108.72,
+    "resultado": {
+        "requisitos": [
+            {
+                "id": "R1",
+                "texto": "Todos los empleados podrán consultar los datos personales de los clientes.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R1",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'consultar los datos personales de los clientes' no incluye criterios para determinar quién es un 'empleado' o cómo se determina el acceso a esta información."
+                    }
+                ]
+            },
+            {
+                "id": "R2",
+                "texto": "Solo los responsables financieros podrán consultar los datos personales de los clientes.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R2",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'los responsables financieros' no incluye criterios para determinar quién es un 'responsable financiero' o cómo se determina el acceso a esta información."
+                    }
+                ]
+            },
+            {
+                "id": "R3",
+                "texto": "El sistema deberá registrar cada acceso realizado a la información de los clientes.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "seguridad",
+                "problemas": [
+                    {
+                        "requisito": "R3",
+                        "tipo": "incompleto",
+                        "descripcion": "La expresión 'cada acceso realizado a la información de los clientes' no incluye información sobre cómo se registra el acceso o qué información se registra."
+                    }
+                ]
+            }
+        ],
+        "problemas_entre_requisitos": []
+    }
+}

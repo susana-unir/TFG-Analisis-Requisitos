@@ -1,0 +1,49 @@
+{
+    "caso": "caso_prueba_01",
+    "arquitectura": "multiagente",
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "run": 4,
+    "tiempo_ejecucion_segundos": 89.85,
+    "resultado": {
+        "requisitos": [
+            {
+                "id": "R1",
+                "texto": "El usuario podrá iniciar sesión con su correo electrónico y contraseña.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": []
+            },
+            {
+                "id": "R2",
+                "texto": "El sistema deberá cargar rápidamente.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "rendimiento",
+                "problemas": [
+                    {
+                        "requisito": "R2",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"rápidamente\" no incluye un criterio que permita medir el rendimiento del sistema."
+                    }
+                ]
+            },
+            {
+                "id": "R3",
+                "texto": "El administrador podrá bloquear cuentas de usuario.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": []
+            }
+        ],
+        "problemas_entre_requisitos": [
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R1",
+                    "R3"
+                ],
+                "descripcion": "Los requisitos R1 y R3 expresan la misma obligación de que el administrador pueda acceder a una cuenta de usuario y bloquearla, lo que indica la existencia de duplicidad."
+            }
+        ]
+    }
+}

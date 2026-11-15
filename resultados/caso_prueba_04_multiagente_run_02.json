@@ -1,0 +1,52 @@
+{
+    "caso": "caso_prueba_04",
+    "arquitectura": "multiagente",
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "run": 2,
+    "tiempo_ejecucion_segundos": 73.15,
+    "resultado": {
+        "requisitos": [
+            {
+                "id": "R1",
+                "texto": "El usuario podrá recuperar su contraseña.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R1",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"recuperar su contraseña\" admite varias interpretaciones, ya que no se indica cómo se realizará este proceso."
+                    }
+                ]
+            },
+            {
+                "id": "R2",
+                "texto": "El sistema deberá generar informes.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R2",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué tipo de informes se deben generar y cómo se deben presentar."
+                    }
+                ]
+            },
+            {
+                "id": "R3",
+                "texto": "El administrador podrá eliminar usuarios.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R3",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué acciones se deben permitir al administrador para eliminar usuarios."
+                    }
+                ]
+            }
+        ],
+        "problemas_entre_requisitos": []
+    }
+}

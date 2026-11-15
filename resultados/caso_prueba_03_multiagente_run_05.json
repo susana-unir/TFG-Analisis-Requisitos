@@ -1,0 +1,61 @@
+{
+    "caso": "caso_prueba_03",
+    "arquitectura": "multiagente",
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "run": 5,
+    "tiempo_ejecucion_segundos": 105.28,
+    "resultado": {
+        "requisitos": [
+            {
+                "id": "R1",
+                "texto": "El usuario podrá modificar los datos de su perfil.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R1",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'modificar los datos de su perfil' es ambigua porque no se indica qué tipo de datos se pueden modificar ni qué acciones se pueden realizar."
+                    }
+                ]
+            },
+            {
+                "id": "R2",
+                "texto": "El usuario podrá actualizar la información de su perfil.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R2",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre cómo se actualizará la información de perfil."
+                    }
+                ]
+            },
+            {
+                "id": "R3",
+                "texto": "El sistema deberá enviar un correo electrónico cuando se cambie la contraseña.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "seguridad",
+                "problemas": [
+                    {
+                        "requisito": "R3",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'cambie la contraseña' es ambigua porque no se indica qué tipo de acciones se deben realizar para cambiar la contraseña."
+                    }
+                ]
+            }
+        ],
+        "problemas_entre_requisitos": [
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R1",
+                    "R2"
+                ],
+                "descripcion": "Los requisitos R1 y R2 describen la misma acción (actualizar la información de su perfil), sobre el mismo objeto (el perfil del usuario) y con la misma finalidad (permite a los usuarios actualizar su información)."
+            }
+        ]
+    }
+}

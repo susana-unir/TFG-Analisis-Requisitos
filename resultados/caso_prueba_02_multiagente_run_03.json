@@ -1,0 +1,52 @@
+{
+    "caso": "caso_prueba_02",
+    "arquitectura": "multiagente",
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "run": 3,
+    "tiempo_ejecucion_segundos": 109.61,
+    "resultado": {
+        "requisitos": [
+            {
+                "id": "R1",
+                "texto": "Todos los empleados podrán consultar los datos personales de los clientes.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R1",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'consultar los datos personales de los clientes' no es clara, ya que no se indica quién está autorizado para realizar esta acción."
+                    }
+                ]
+            },
+            {
+                "id": "R2",
+                "texto": "Solo los responsables financieros podrán consultar los datos personales de los clientes.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R2",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'los responsables financieros' no es clara, ya que no se define qué tipo de responsabilidad tiene este título."
+                    }
+                ]
+            },
+            {
+                "id": "R3",
+                "texto": "El sistema deberá registrar cada acceso realizado a la información de los clientes.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "seguridad",
+                "problemas": [
+                    {
+                        "requisito": "R3",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué tipo de acceso se considera 'realizado' y cómo se registra."
+                    }
+                ]
+            }
+        ],
+        "problemas_entre_requisitos": []
+    }
+}
