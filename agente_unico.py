@@ -7,6 +7,88 @@ from pathlib import Path
 
 URL_OLLAMA = "http://localhost:11434/api/generate"
 MODELO = "llama3.2:3b"
+ESQUEMA_SALIDA = {
+    "type": "object",
+    "properties": {
+        "requisitos": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string"
+                    },
+                    "texto": {
+                        "type": "string"
+                    },
+                    "tipo": {
+                        "type": "string",
+                        "enum": ["funcional", "no funcional"]
+                    },
+                    "categoria_no_funcional": {
+                        "type": ["string", "null"]
+                    },
+                    "problemas": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "tipo": {
+                                    "type": "string",
+                                    "enum": ["ambigüedad", "incompleto"]
+                                },
+                                "descripcion": {
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "tipo",
+                                "descripcion"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "id",
+                    "texto",
+                    "tipo",
+                    "categoria_no_funcional",
+                    "problemas"
+                ]
+            }
+        },
+        "problemas_entre_requisitos": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "tipo": {
+                        "type": "string",
+                        "enum": ["contradicción", "duplicidad"]
+                    },
+                    "requisitos": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "descripcion": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "tipo",
+                    "requisitos",
+                    "descripcion"
+                ]
+            }
+        }
+    },
+    "required": [
+        "requisitos",
+        "problemas_entre_requisitos"
+    ]
+}
 TEMPERATURA = 0.2
 
 # --------------------------------------------------
@@ -114,6 +196,7 @@ datos = {
     "model": MODELO,
     "prompt": prompt,
     "stream": False,
+    "format": ESQUEMA_SALIDA,
     "options": {
         "temperature": TEMPERATURA
     }
@@ -138,30 +221,14 @@ tiempo_ejecucion = fin - inicio
 print("Respuesta recibida.")
 
 
-
 resultado = respuesta.json()
 texto_respuesta = resultado["response"]
 
 print(texto_respuesta)
 
-# --------------------------------------------------
-# 7. Eliminar posibles marcas Markdown
-# --------------------------------------------------
-texto_respuesta = texto_respuesta.strip()
-
-if texto_respuesta.startswith("```json"):
-    texto_respuesta = texto_respuesta[7:]
-
-if texto_respuesta.startswith("```"):
-    texto_respuesta = texto_respuesta[3:]
-
-if texto_respuesta.endswith("```"):
-    texto_respuesta = texto_respuesta[:-3]
-
-texto_respuesta = texto_respuesta.strip()
 
 # --------------------------------------------------
-# 8. Convertir y normalizar el JSON
+# 7. Convertir y normalizar el JSON
 # --------------------------------------------------
 try:
     datos_json = json.loads(texto_respuesta)
@@ -237,7 +304,7 @@ try:
 
 
     # --------------------------------------------------
-    # 9. Buscar número de ejecución disponible
+    # 8. Buscar número de ejecución disponible
     # --------------------------------------------------
     os.makedirs("resultados", exist_ok=True)
 
@@ -257,7 +324,7 @@ try:
 
 
  # --------------------------------------------------
-    # 10. Preparar resultado final
+    # 9. Preparar resultado final
     # --------------------------------------------------
 
     salida_final = {
@@ -278,7 +345,7 @@ try:
     }
 
       # --------------------------------------------------
-    # 11. Guardar resultado
+    # 10. Guardar resultado
     # --------------------------------------------------
 
     with open(
