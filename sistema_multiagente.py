@@ -12,6 +12,156 @@ TEMPERATURA = 0.2
 
 
 # --------------------------------------------------
+# Esquemas JSON para salidas estructuradas de Ollama
+# --------------------------------------------------
+
+ESQUEMA_EXTRACCION = {
+    "type": "object",
+    "properties": {
+        "requisitos": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {"type": "string"},
+                    "texto": {"type": "string"}
+                },
+                "required": ["id", "texto"]
+            }
+        }
+    },
+    "required": ["requisitos"]
+}
+
+ESQUEMA_CLASIFICACION = {
+    "type": "object",
+    "properties": {
+        "requisitos": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {"type": "string"},
+                    "texto": {"type": "string"},
+                    "tipo": {
+                        "type": "string",
+                        "enum": ["funcional", "no funcional"]
+                    },
+                    "categoria_no_funcional": {
+                        "type": ["string", "null"]
+                    }
+                },
+                "required": [
+                    "id",
+                    "texto",
+                    "tipo",
+                    "categoria_no_funcional"
+                ]
+            }
+        }
+    },
+    "required": ["requisitos"]
+}
+
+ESQUEMA_REVISION_LOCAL = {
+    "type": "object",
+    "properties": {
+        "problemas_locales": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "requisito": {"type": "string"},
+                    "tipo": {
+                        "type": "string",
+                        "enum": ["ambigüedad", "incompleto"]
+                    },
+                    "descripcion": {"type": "string"}
+                },
+                "required": [
+                    "requisito",
+                    "tipo",
+                    "descripcion"
+                ]
+            }
+        }
+    },
+    "required": ["problemas_locales"]
+}
+
+ESQUEMA_CONTRADICCIONES = {
+    "type": "object",
+    "properties": {
+        "contradicciones": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "tipo": {
+                        "type": "string",
+                        "enum": ["contradicción"]
+                    },
+                    "requisitos": {
+                        "type": "array",
+                        "items": {"type": "string"}
+                    },
+                    "descripcion": {"type": "string"}
+                },
+                "required": [
+                    "tipo",
+                    "requisitos",
+                    "descripcion"
+                ]
+            }
+        }
+    },
+    "required": ["contradicciones"]
+}
+
+ESQUEMA_DUPLICIDADES = {
+    "type": "object",
+    "properties": {
+        "duplicidades": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "tipo": {
+                        "type": "string",
+                        "enum": ["duplicidad"]
+                    },
+                    "requisitos": {
+                        "type": "array",
+                        "items": {"type": "string"}
+                    },
+                    "descripcion": {"type": "string"}
+                },
+                "required": [
+                    "tipo",
+                    "requisitos",
+                    "descripcion"
+                ]
+            }
+        }
+    },
+    "required": ["duplicidades"]
+}
+
+ESQUEMA_VERIFICACION_RELACION = {
+    "type": "object",
+    "properties": {
+        "confirmada": {"type": "boolean"},
+        "descripcion": {"type": "string"}
+    },
+    "required": [
+        "confirmada",
+        "descripcion"
+    ]
+}
+
+
+
+# --------------------------------------------------
 # 1. Estado compartido
 # --------------------------------------------------
 
@@ -68,6 +218,7 @@ Texto a analizar:
         "model": MODELO,
         "prompt": prompt,
         "stream": False,
+        "format": ESQUEMA_EXTRACCION,
         "options": {
             "temperature": TEMPERATURA
         }
@@ -84,31 +235,6 @@ Texto a analizar:
 
     print("\nRespuesta del agente de extracción:")
     print(texto_respuesta)
-
-    # Limpiar la respuesta
-    if "```json" in texto_respuesta:
-
-        inicio = texto_respuesta.find("```json") + len("```json")
-
-        fin = texto_respuesta.find(
-            "```",
-            inicio
-        )
-
-        if fin != -1:
-            texto_respuesta = texto_respuesta[
-                inicio:fin
-            ].strip()
-
-    else:
-
-        inicio = texto_respuesta.find("{")
-        fin = texto_respuesta.rfind("}")
-
-        if inicio != -1 and fin != -1:
-            texto_respuesta = texto_respuesta[
-                inicio:fin + 1
-            ].strip()
 
     try:
         datos_json = json.loads(texto_respuesta)
@@ -200,6 +326,7 @@ Requisitos a clasificar:
         "model": MODELO,
         "prompt": prompt,
         "stream": False,
+        "format": ESQUEMA_CLASIFICACION,
         "options": {
             "temperature": TEMPERATURA
         }
@@ -225,36 +352,8 @@ Requisitos a clasificar:
         texto_respuesta
     )
 
-    # --------------------------------------------------
-    # Buscar el primer objeto JSON de la respuesta
-    # --------------------------------------------------
-
-    inicio = texto_respuesta.find("{")
-
-    if inicio == -1:
-
-        print(
-            "Error: no se ha encontrado JSON "
-            "en la respuesta del agente de clasificación."
-        )
-
-        return {
-            "requisitos_clasificados": []
-        }
-
-    fragmento = texto_respuesta[inicio:]
-
-    # --------------------------------------------------
-    # Extraer el primer JSON válido
-    # --------------------------------------------------
-
     try:
-
-        decoder = json.JSONDecoder()
-
-        datos_json, _ = decoder.raw_decode(
-            fragmento
-        )
+        datos_json = json.loads(texto_respuesta)
 
     except json.JSONDecodeError as error:
 
@@ -417,6 +516,7 @@ Requisitos a revisar:
         "model": MODELO,
         "prompt": prompt,
         "stream": False,
+        "format": ESQUEMA_REVISION_LOCAL,
         "options": {
             "temperature": TEMPERATURA
         }
@@ -434,31 +534,6 @@ Requisitos a revisar:
     print("\nRespuesta del agente de revisión local:")
     print(texto_respuesta)
 
-    # Limpiar posibles bloques Markdown
-    if "```json" in texto_respuesta:
-
-        inicio = texto_respuesta.find("```json") + len("```json")
-
-        fin = texto_respuesta.find(
-            "```",
-            inicio
-        )
-
-        if fin != -1:
-            texto_respuesta = texto_respuesta[
-                inicio:fin
-            ].strip()
-
-    else:
-
-        inicio = texto_respuesta.find("{")
-        fin = texto_respuesta.rfind("}")
-
-        if inicio != -1 and fin != -1:
-            texto_respuesta = texto_respuesta[
-                inicio:fin + 1
-            ].strip()
-
     try:
         datos_json = json.loads(texto_respuesta)
 
@@ -466,6 +541,9 @@ Requisitos a revisar:
             "problemas_locales",
             []
         )
+
+        if not isinstance(problemas_locales, list):
+            problemas_locales = []
 
         for problema in problemas_locales:
 
@@ -485,9 +563,6 @@ Requisitos a revisar:
                     ""
                 )
             )        
-
-        if not isinstance(problemas_locales, list):
-            problemas_locales = []
 
         print(
             f"Problemas locales detectados: "
@@ -580,6 +655,7 @@ Requisitos:
         "model": MODELO,
         "prompt": prompt,
         "stream": False,
+        "format": ESQUEMA_CONTRADICCIONES,
         "options": {
             "temperature": TEMPERATURA
         }
@@ -605,29 +681,8 @@ Requisitos:
         texto_respuesta
     )
 
-    # Buscar el primer JSON
-    inicio = texto_respuesta.find("{")
-
-    if inicio == -1:
-
-        print(
-            "No se ha encontrado JSON "
-            "en la respuesta."
-        )
-
-        return {
-            "contradicciones": []
-        }
-
-    fragmento = texto_respuesta[inicio:]
-
     try:
-
-        decoder = json.JSONDecoder()
-
-        datos_json, _ = decoder.raw_decode(
-            fragmento
-        )
+        datos_json = json.loads(texto_respuesta)
 
     except json.JSONDecodeError as error:
 
@@ -716,7 +771,7 @@ def agente_duplicidades(estado: EstadoMultiagente):
         )
 
         return {
-            "duplicidades_detectadas": []
+            "duplicidades": []
         }
 
     prompt = f"""
@@ -795,6 +850,7 @@ Requisitos a analizar:
         "model": MODELO,
         "prompt": prompt,
         "stream": False,
+        "format": ESQUEMA_DUPLICIDADES,
         "options": {
             "temperature": TEMPERATURA
         }
@@ -811,31 +867,6 @@ Requisitos a analizar:
 
     print("\nRespuesta del agente de duplicidades:")
     print(texto_respuesta)
-
-    # Limpiar respuesta
-    if "```json" in texto_respuesta:
-
-        inicio = texto_respuesta.find("```json") + len("```json")
-
-        fin = texto_respuesta.find(
-            "```",
-            inicio
-        )
-
-        if fin != -1:
-            texto_respuesta = texto_respuesta[
-                inicio:fin
-            ].strip()
-
-    else:
-
-        inicio = texto_respuesta.find("{")
-        fin = texto_respuesta.rfind("}")
-
-        if inicio != -1 and fin != -1:
-            texto_respuesta = texto_respuesta[
-                inicio:fin + 1
-            ].strip()
 
     try:
         datos_json = json.loads(texto_respuesta)
@@ -1056,6 +1087,7 @@ o:
             "model": MODELO,
             "prompt": prompt,
             "stream": False,
+            "format": ESQUEMA_VERIFICACION_RELACION,
             "options": {
                 "temperature": TEMPERATURA
             }
@@ -1085,21 +1117,8 @@ o:
 
         print(texto_respuesta)
 
-        # Buscar JSON
-        inicio = texto_respuesta.find("{")
-
-        if inicio == -1:
-            continue
-
-        fragmento = texto_respuesta[inicio:]
-
         try:
-
-            decoder = json.JSONDecoder()
-
-            datos_json, _ = decoder.raw_decode(
-                fragmento
-            )
+            datos_json = json.loads(texto_respuesta)
 
         except json.JSONDecodeError:
 
