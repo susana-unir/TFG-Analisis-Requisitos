@@ -1,0 +1,10 @@
+R1: The product shall allow the user to select a chosen language from one of the target market countries.
+R2: The product shall allow for customization of start page and views preferences.
+R3:  An employee will be able to successfully use the product within a few minutes.  After informally navigating the product for less than 15 minutes  users shall be able to successfully setup meetings and reserve conference rooms.
+R4: The product shall use a standard navigation menu familiar to most web users.
+R5: The product shall allow for intuitive searching of available conference rooms.
+R6: The product shall conform to the Americans with Disabilities Act.
+R7: The response shall be fast enough to avoid interrupting the user�s flow of thought.  90% of tasks shall complete within 5 seconds.  98% of tasks shall complete within 8 seconds.
+R8:  Aside from server failure  the software product shall achieve 99.99% up time.
+R9: The product shall create an exception log of problems encountered within the product for transmission to our company for analysis and resolution.
+R10:  The product shall be capable of handling up to 1 000 concurrent requests.  This number will increase to 2 000 by Release 2.  The concurrency capacity must be able to handle peak scheduling times such as early morning and late afternoon hours.

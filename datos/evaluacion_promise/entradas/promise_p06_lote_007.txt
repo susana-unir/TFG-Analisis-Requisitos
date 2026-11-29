@@ -1,0 +1,10 @@
+R1: The product shall record the transportation status of equipment reserved.
+R2: The product shall display a map of the company building showing conference room locations.
+R3: The product shall record updated meeting agendas.
+R4: The product shall send a meeting confirmation to the meeting organizer.
+R5: The product shall display room equipment according to search parameters.
+R6: The product shall display conference rooms according to search parameters.
+R7: The product shall record different meeting types.
+R8: The product shall record all the equipment that has been reserved.
+R9: The product shall notify building personnel of equipment transport requests.
+R10: The product will allow priviledged users to view meeting schedules in multiple reporting views.

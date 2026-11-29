@@ -4,6 +4,7 @@ import html
 import time
 import os
 from pathlib import Path
+import argparse
 
 URL_OLLAMA = "http://localhost:11434/api/generate"
 MODELO = "llama3.2:3b"
@@ -94,8 +95,22 @@ TEMPERATURA = 0.2
 # --------------------------------------------------
 # 1. Archivo de entrada
 # --------------------------------------------------
-archivo_entrada = Path("datos/caso_prueba_04.txt")
-# Obtiene automáticamente "caso_prueba_01"
+parser = argparse.ArgumentParser()
+
+parser.add_argument(
+    "archivo",
+    nargs="?",
+    default="datos/caso_prueba_04.txt",
+    help="Ruta del archivo de requisitos"
+)
+
+args = parser.parse_args()
+
+archivo_entrada = Path(args.archivo)
+
+if not archivo_entrada.is_file():
+    parser.error(f"No existe el archivo: {archivo_entrada}")
+
 caso = archivo_entrada.stem
 
 # --------------------------------------------------
@@ -183,6 +198,22 @@ Importante:
 - No copies literalmente los textos entre < >.
 - La descripción del problema debe explicar el problema concreto detectado.
 - Si no existe ningún problema, usa una lista vacía: [].
+
+IMPORTANTE SOBRE EL IDIOMA Y EL TEXTO ORIGINAL:
+
+Los requisitos de entrada pueden estar escritos en inglés.
+
+No traduzcas los requisitos al español ni a ningún otro idioma.
+
+Debes conservar exactamente el texto original de cada requisito,
+sin reformularlo, resumirlo ni corregirlo.
+
+El campo "texto" debe contener literalmente el requisito recibido.
+
+Puedes escribir las descripciones de los problemas en español.
+
+La clasificación debe basarse en el significado del requisito
+original, independientemente de su idioma.
 
 Texto a analizar:
 

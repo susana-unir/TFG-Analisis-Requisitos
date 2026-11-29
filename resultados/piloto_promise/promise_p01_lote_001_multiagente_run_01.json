@@ -1,0 +1,134 @@
+{
+    "caso": "promise_p01_lote_001",
+    "arquitectura": "multiagente",
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "run": 1,
+    "tiempo_ejecucion_segundos": 242.82,
+    "resultado": {
+        "requisitos": [
+            {
+                "id": "R1",
+                "texto": "The system shall refresh the display every 60 seconds.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R1",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"every 60 seconds\" no especifica qué tipo de evento o acción se considera como un evento que requiere actualización."
+                    }
+                ]
+            },
+            {
+                "id": "R2",
+                "texto": "The application shall match the color of the schema set forth by Department of Homeland Security",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": []
+            },
+            {
+                "id": "R3",
+                "texto": "If projected the data must be readable. On a 10x10 projection screen 90% of viewers must be able to read Event / Activity data from a viewing distance of 30",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R3",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"readable\" no define qué características de la información deben ser leídas para considerarla readable."
+                    }
+                ]
+            },
+            {
+                "id": "R4",
+                "texto": "The product shall be available during normal business hours. As long as the user has access to the client PC the system will be available 99% of the time during the first six months of operation.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": []
+            },
+            {
+                "id": "R5",
+                "texto": "If projected the data must be understandable. On a 10x10 projection screen 90% of viewers must be able to determine that Events or Activities are occuring in current time from a viewing distance of 100",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R5",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"understandable\" no define qué características de la información deben ser comprendidas para considerarla understandable."
+                    }
+                ]
+            },
+            {
+                "id": "R6",
+                "texto": "The product shall ensure that it can only be accessed by authorized users. The product will be able to distinguish between authorized and unauthorized users in all access attempts",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": []
+            },
+            {
+                "id": "R7",
+                "texto": "The product shall be intuitive and self-explanatory. 90% of new users shall be able to start the display of Events or Activities within 90 minutes of using the product.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R7",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"intuitive y self-explanatory\" no define qué características del sistema deben ser intuitivas y explicativas."
+                    }
+                ]
+            },
+            {
+                "id": "R8",
+                "texto": "The product shall respond fast to keep up-to-date data in the display.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R8",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"keep up-to-date data\" no especifica qué tipo de datos deben ser actualizados y cómo se actualizan."
+                    }
+                ]
+            },
+            {
+                "id": "R9",
+                "texto": "The system shall have a MDI form that allows for the viewing of the graph and the data table.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R9",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué tipo de datos se deben visualizar en el MDI form."
+                    }
+                ]
+            },
+            {
+                "id": "R10",
+                "texto": "The system shall display Events in a vertical table by time.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R10",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué características de los eventos se deben mostrar en la tabla vertical por tiempo."
+                    }
+                ]
+            }
+        ],
+        "problemas_entre_requisitos": [
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R1",
+                    "R8"
+                ],
+                "descripcion": "Ambos requisitos requieren que el sistema actualice la pantalla de manera periódica, lo que indica una duplicidad en la acción y finalidad de los requisitos."
+            }
+        ]
+    }
+}

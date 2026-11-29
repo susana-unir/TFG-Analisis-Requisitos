@@ -1,0 +1,10 @@
+R1: Administrator shall be able to activate a pre-paid card via the Administration section in under 5 seconds.
+R2:  Customer shall be able to check the status of their prepaid card  by entering in the PIN number  in under 5 seconds.
+R3: System shall let customers register on the website as a �pay as you go� user in under 5 minutes.
+R4: System shall let customers register on the website as a �unlimited movie subscriber� user in under 10 minutes.
+R5: System shall let existing customers log into the website with their email address and password in under 5 seconds.
+R6:  System shall let customers cancel their account  process shall take no longer than 2 minutes.  Database will mark the account as inactive  and user will not be able to log into the website.
+R7: System shall let administrator de-activate a customer account in under 1 minute. Customer will no longer be able to access the website.
+R8: System shall let administrator add/remove movies on the website in under 5 minutes.  Entered movie information will be stored in the database and will now be available on the website.
+R9: System shall let the administrator add/remove categories on the website in under 5 minutes.
+R10: System shall let Izogn Manager access sales and usage statistics in under 2 minutes.

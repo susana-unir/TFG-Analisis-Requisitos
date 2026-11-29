@@ -1,0 +1,10 @@
+R1:  If a user account is revoked  it can only be re-instantiated by the System Administrator.
+R2: Only the System Administrator shall be able to reset a revoked user logon account
+R3: The Disputes application shall manipulate and view business data. Users will not have direct access to data files or databases.
+R4: All updates to data files or database must be initiated from the Disputes System.
+R5: The Disputes application must conform to the legal requirements as specified by the Merchant Operating Regulations.
+R6: All business rules specified in the Disputes System shall be in compliance with the Merchant Operating Regulations.
+R7: The Disputes application must conform to the legal requirements as specified by Regulation E and Regulation Z that govern credit card disputes processing.
+R8: All business rules specified in the Disputes System shall be in compliance to the guidelines of Regulation E and Regulation Z.
+R9: The Disputes application must maintain a detailed history of every action that a user takes on a dispute case.  This ensures a complete audit trail if questions arise later on with regard to a particular dispute case.
+R10: All actions that modify an existing dispute case must be recorded in the case history.

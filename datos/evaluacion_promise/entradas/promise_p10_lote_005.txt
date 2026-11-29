@@ -1,0 +1,10 @@
+R1:  When the hit results in sinking a ship  the product shall mark the ship as sunk on the defensive grid of the defensive player.
+R2:  When the hit results in sinking a ship  the product shall indicate the type of ship sunk on the defensive grid of the defensive player.
+R3:  When the hit results in sinking a ship  the product shall mark the ship as sunk on the offensive grid of the offensive player.
+R4:  If the shot was marked as a hit  the product shall allow the offensive player to define a shot.
+R5:  If the shot was marked as a miss  the product shall change the status of the offensive player to defensive
+R6:  If the shot was marked as a miss  the product shall change the status of the defensive player to offensive
+R7: The product shall continue to assign turns until the game is ended.
+R8:  The product shall end a game when a hit by the offensive player results in sinking the last of the defensive player�s ships  which had not been previously marked as sunk.
+R9: The product shall allow a player to end a game at any time during the game.
+R10:  When a game is ended  the product shall notify the players that the game is ended.

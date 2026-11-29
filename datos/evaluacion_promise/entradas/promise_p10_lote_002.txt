@@ -1,0 +1,10 @@
+R1: The product shall protect the identity of the players. The product shall provide players no access to information that might reveal the identity of another player.
+R2: The product shall be intuitive and self-explanatory.  Nine out ten users shall be able to successfully complete a game with no training.
+R3:  The product shall be available to players who understand English  Spanish and French.  The product shall allow the user to select the language upon accessing the product.
+R4: The product shall provide players no access to information that might reveal the identity of another player
+R5: The response time shall be fast enough to maintain the flow of the game. The response time shall be no more than 2 seconds for 95% of responses and no more than 4% for the remaining responses.
+R6: The product shall maintain a list of players.
+R7: The product shall allow a user to identify himself or herself as a player.
+R8:  Once a game has been initiated  the product shall make the players assigned to the game unavailable for selection from the list of players.
+R9: The product shall allow a user to remove himself or herself from the list of players at any time.
+R10: The product shall make inactive players unavailable for selection from the list of players.

@@ -1,0 +1,10 @@
+R1: The product shall simulate the look of ships at sea.
+R2: The product shall display the grids within a circle as a view from a periscope.
+R3: The product shall display each type of ship in a grid using an image of the specific type of ship.
+R4:  When the offensive player takes a shot  the product shall simulate the sound of a ship at sea.
+R5:  When a shot is marked as a miss  the product shall simulate the sound of a shot missing its target.
+R6:  When a shot is marked as a hit  the product shall simulate the sound of a shot hitting its target.
+R7:  When a ship is sunk  the product shall simulate the sound of a sinking ship.
+R8:  The product shall be available 24 hours per day  seven days per week.
+R9: The product shall able to handle a large number of games simultaneously.
+R10: The response time shall be fast enough to maintain the flow of the game.  The response time shall be no more than 2 seconds for 95% of responses and no more than 4% for the remaining responses.

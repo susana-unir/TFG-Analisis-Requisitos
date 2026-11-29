@@ -1,0 +1,10 @@
+R1: The product shall assign the organizers contact information to each meeting they create.
+R2: The product will record meeting acknowledgements.
+R3: The product shall store new conference rooms.
+R4: The product shall update existing conference rooms.
+R5: The product will be able to delete conference rooms.
+R6: The product shall be able to store new room equipment.
+R7: The product will update existing room equipment.
+R8: The product shall be able to delete room equipment.
+R9: The product shall allow an organizer to invite other employees to meetings.
+R10:  Each time a conference room is reserved  the conference room schedule shall be updated to reflect the time and date of the reservation.

@@ -1,0 +1,10 @@
+R1: The product shall be available 99% of the time. Rationale: To avoid service interruption during busiest customer service response periods. The product shall be available 99.99% of the time for regular business days.
+R2: The product shall be robust.The product shall have fault avoidance based on standards adoption.
+R3: The product shall be robust with fault tolerance.The product shall have fault tolerance by using recovery technique compensatory transaction and routing around failures.
+R4: The product shall be able to process all transactions.The product shall process minimum of 1 million transactions per year.
+R5: The product shall be platform independent.The product shall enable access to any type of development environment and platform.
+R6: The product shall interface CSR and Datastream.The product shall exchange messages between CSR and EAM on a real time basis without any direct interfaces between two systems.
+R7:  : The product shall continue to operate during upgrade  change or new resource addition.The product shall be able to continue to operate with no interruption in service due to new resource additions.
+R8: The product shall be updated on a regular basis.The product will have a new major feature introduced every six months and quarterly maintenance releases every six months.
+R9: The product shall operate with every platform.The product shall accommodate any new technology without any change in its architecture.
+R10:  The product shall have security.The product shall provide authentication  and authorization.

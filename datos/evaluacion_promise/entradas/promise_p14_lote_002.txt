@@ -1,0 +1,6 @@
+R1: The application shall have a downtime of at most 10 minutes per year.
+R2: The application shall run on a web application server.
+R3: A primary database will be used to store cached data for active users.
+R4: A secondary database will be used to store historical statistics and data.
+R5: Application updates shall occur between 3AM and 6 AM CST on Wednesday morning during the middle of the NFL season.
+R6: New System version releases shall be released at the beginning of each NFL season.

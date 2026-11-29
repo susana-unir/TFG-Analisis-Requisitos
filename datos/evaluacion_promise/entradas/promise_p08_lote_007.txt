@@ -1,0 +1,10 @@
+R1:  The website shall make its user aware of its information practices before collection data from them via a Privacy Policy  accessible on all pages of the website.
+R2: The system shall notify customers of changes to its information policy.
+R3: The system shall reveal private information only in compliance with the organization�s information policy.
+R4:  All customer information will be stored on a secure database  accessible only to authorized personnel.
+R5: All credit card information will be encrypted in the database.
+R6: The streaming server will have anti-virus software to prevent infection of malicious viruses.
+R7: The website should cater to all tribes in Nigeria.
+R8: The website shall not be offensive to religious or ethnic groups.
+R9:  The website should appeal to all Africans  not only Nigerians.
+R10: The website should use Flash to provide animation on the home page.

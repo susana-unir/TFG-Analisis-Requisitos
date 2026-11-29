@@ -1,0 +1,111 @@
+{
+  "modelo": "llama3.2:3b",
+  "temperatura": 0.2,
+  "arquitectura": "agente_unico",
+  "caso": "promise_p03_lote_004",
+  "run": 1,
+  "tiempo_ejecucion_segundos": 90.22,
+  "requisitos": [
+    {
+      "id": "R1",
+      "texto": "The system shall protect private information in accordance with the organization�s information policy.",
+      "tipo": "no funcional",
+      "categoria_no_funcional": "seguridad",
+      "problemas": [
+        {
+          "tipo": "ambigüedad",
+          "descripcion": "La expresión \"in accordance with the organization�s information policy\" es ambigua porque no se especifica qué política de información se refiere."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "texto": "The system shall be built such that it is as secure as possible from malicious interference.",
+      "tipo": "no funcional",
+      "categoria_no_funcional": "seguridad",
+      "problemas": []
+    },
+    {
+      "id": "R3",
+      "texto": "The system shall use the organization�s standard virus protection software to help monitor threats to itself.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R4",
+      "texto": "A cohort shall be associated to one Program of Study offered by the department.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R5",
+      "texto": "Program Administrators and Nursing Staff Members shall be able to add a listing of students to a cohort.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R6",
+      "texto": "Program Administrators and Nursing Staff Members shall be able to add a single student to a cohort",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R7",
+      "texto": "Students added to a cohort shall be eligible for the cohort�s Program of Study.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R8",
+      "texto": "Program Administrators and Nursing Staff Members shall be able to specify the preferred sequence of classes for a given cohort.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R9",
+      "texto": " For each class within a sequence for a cohort  Program Administrators and Nursing Staff Members shall be able to specify which quarter that class will be offered.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R10",
+      "texto": " For each class within a sequence for a cohort  Program Administrators and Nursing Staff Members shall be able to specify which quarter that class will be offered.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    }
+  ],
+  "problemas_entre_requisitos": [
+    {
+      "tipo": "duplicidad",
+      "requisitos": [
+        "R8",
+        "R9"
+      ],
+      "descripcion": "Los requisitos R8 y R9 establecen condiciones incompatibles porque se requiere especificar la secuencia de clases y el cuatrimestre para cada clase, lo que puede generar ambigüedad."
+    }
+  ],
+  "control_textos_promise": {
+    "requisitos_comprobados": 10,
+    "textos_diferentes": 2,
+    "detalle_cambios": [
+      {
+        "id": "R9",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "For each class within a sequence for a cohort  Program Administrators and Nursing Staff Members shall be able to specify which quarter that class will be offered."
+      },
+      {
+        "id": "R10",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "For each class within a sequence for a cohort  Program Administrators and Nursing Staff Members shall be able to specify which quarter that class will be offered."
+      }
+    ]
+  }
+}

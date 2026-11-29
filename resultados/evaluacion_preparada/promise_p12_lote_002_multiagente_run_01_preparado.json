@@ -1,0 +1,168 @@
+{
+  "caso": "promise_p12_lote_002",
+  "arquitectura": "multiagente",
+  "modelo": "llama3.2:3b",
+  "temperatura": 0.2,
+  "run": 1,
+  "tiempo_ejecucion_segundos": 251.56,
+  "resultado": {
+    "requisitos": [
+      {
+        "id": "R1",
+        "texto": "The product shall be available 99% of the time. Rationale: To avoid service interruption during busiest customer service response periods. The product shall be available 99.99% of the time for regular business days.",
+        "tipo": "no funcional",
+        "categoria_no_funcional": "disponibilidad",
+        "problemas": [
+          {
+            "requisito": "R1",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"99% of the time\" es ambigua porque no se especifica qué tipo de tiempo se refiere (días, semanas, meses, etc.)"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "texto": "The product shall be robust.The product shall have fault avoidance based on standards adoption.",
+        "tipo": "no funcional",
+        "categoria_no_funcional": "robustez",
+        "problemas": [
+          {
+            "requisito": "R2",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"robust\" es ambigua porque no se define qué características o criterios se deben cumplir para considerar que el producto es robusto"
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "texto": "The product shall be robust with fault tolerance.The product shall have fault tolerance by using recovery technique compensatory transaction and routing around failures.",
+        "tipo": "no funcional",
+        "categoria_no_funcional": "robustez",
+        "problemas": [
+          {
+            "requisito": "R3",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"robust with fault tolerance\" es ambigua porque no se especifica cómo se debe implementar la tolerancia a fallos"
+          }
+        ]
+      },
+      {
+        "id": "R4",
+        "texto": "The product shall be able to process all transactions.The product shall process minimum of 1 million transactions per year.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R4",
+            "tipo": "incompleto",
+            "descripcion": "Falta información sobre qué tipo de transacciones se deben procesar (transacciones financieras, transacciones de datos, etc.)"
+          }
+        ]
+      },
+      {
+        "id": "R5",
+        "texto": "The product shall be platform independent.The product shall enable access to any type of development environment and platform.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R5",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"platform independent\" es ambigua porque no se especifica qué tipo de plataformas se deben soportar"
+          }
+        ]
+      },
+      {
+        "id": "R6",
+        "texto": "The product shall interface CSR and Datastream.The product shall exchange messages between CSR and EAM on a real time basis without any direct interfaces between two systems.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R6",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"real time basis\" es ambigua porque no se especifica qué tipo de tiempo se refiere (tiempo real, tiempo de respuesta, etc.)"
+          }
+        ]
+      },
+      {
+        "id": "R7",
+        "texto": " : The product shall continue to operate during upgrade  change or new resource addition.The product shall be able to continue to operate with no interruption in service due to new resource additions.",
+        "tipo": "no funcional",
+        "categoria_no_funcional": "disponibilidad",
+        "problemas": [
+          {
+            "requisito": "R7",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"upgrade change or new resource addition\" es ambigua porque no se especifica qué tipo de cambios o adiciones se deben considerar"
+          }
+        ]
+      },
+      {
+        "id": "R8",
+        "texto": "The product shall be updated on a regular basis.The product will have a new major feature introduced every six months and quarterly maintenance releases every six months.",
+        "tipo": "no funcional",
+        "categoria_no_funcional": "actualización",
+        "problemas": [
+          {
+            "requisito": "R8",
+            "tipo": "incompleto",
+            "descripcion": "Falta información sobre qué tipo de características o funcionalidades se deben incluir en cada actualización"
+          }
+        ]
+      },
+      {
+        "id": "R9",
+        "texto": "The product shall operate with every platform.The product shall accommodate any new technology without any change in its architecture.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R9",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"every platform\" es ambigua porque no se especifica qué tipo de plataformas se deben soportar"
+          }
+        ]
+      },
+      {
+        "id": "R10",
+        "texto": " The product shall have security.The product shall provide authentication  and authorization.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R10",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"authentication and authorization\" es ambigua porque no se especifica qué tipo de autenticación y autorización se deben implementar"
+          }
+        ]
+      }
+    ],
+    "problemas_entre_requisitos": [
+      {
+        "tipo": "duplicidad",
+        "requisitos": [
+          "R2",
+          "R3"
+        ],
+        "descripcion": "Ambos requisitos expresan la misma obligación de que el producto sea robusto y tener fault tolerance."
+      }
+    ]
+  },
+  "control_textos_promise": {
+    "requisitos_comprobados": 10,
+    "textos_diferentes": 2,
+    "detalle_cambios": [
+      {
+        "id": "R7",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "The product shall continue to operate during upgrade  change or new resource addition.The product shall be able to continue to operate with no interruption in service due to new resource additions."
+      },
+      {
+        "id": "R10",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "The product shall have security.The product shall provide authentication  and authorization."
+      }
+    ]
+  }
+}

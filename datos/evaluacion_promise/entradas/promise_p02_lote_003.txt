@@ -1,0 +1,10 @@
+R1: The product shall be able to support multiple remote users
+R2: The product shall be able support 1000 simultaneous users.
+R3: The product shall be capable of handling the existing 1000 users. This number is expected to grow 5 times within the next year.
+R4: The product shall be installed by an untrained realtor   without recourse to separately-printed instructions.
+R5: 90% of untrained realtors shall be able to install the product on their device without printed instructions
+R6: The product is expected to run on Windows CE and Palm operating systems.
+R7: Only registered realtors shall be able to access the system.
+R8: Every user of the system shall be authenticated and authorized.
+R9: The product shall prevent its data from incorrect data being introduced.
+R10: The system shall allow a real estate agent to query MLS information

@@ -1,0 +1,95 @@
+{
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "arquitectura": "agente_unico",
+    "caso": "promise_p01_lote_001",
+    "run": 1,
+    "tiempo_ejecucion_segundos": 113.63,
+    "requisitos": [
+        {
+            "id": "R1",
+            "texto": "El sistema debe refrescar la pantalla cada 60 segundos.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": [
+                {
+                    "tipo": "ambigüedad",
+                    "descripcion": "La expresión \"cada 60 segundos\" no incluye un criterio medible para determinar si el sistema debe refrescar la pantalla cada 60 segundos exactos o si se permite un margen de error."
+                }
+            ]
+        },
+        {
+            "id": "R2",
+            "texto": "La aplicación debe coincidir con el color del esquema establecido por el Departamento de Seguridad Nacional.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R3",
+            "texto": "Si se proyecta, el datos deben ser leíbles. En una pantalla de 10x10, el 90% de los espectadores deben poder leer Eventos / Actividades desde una distancia de 30.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R4",
+            "texto": "El producto debe estar disponible durante las horas de negocio normales. A medida que el usuario tenga acceso al cliente PC, el sistema estará disponible el 99% del tiempo durante los primeros seis meses de operación.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R5",
+            "texto": "Si se proyecta, el datos deben ser comprensibles. En una pantalla de 10x10, el 90% de los espectadores debe poder determinar que los Eventos o Actividades están ocurriendo en el momento actual desde una distancia de 100.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R6",
+            "texto": "El producto debe asegurarse de que solo se pueda acceder a usuarios autorizados. El producto podrá distinguir entre usuarios autorizados e inautorizados en todas las intentonas de acceso.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R7",
+            "texto": "El producto debe ser intuitorio y autoexplicativo. El 90% de los nuevos usuarios debe poder iniciar la visualización de los Eventos o Actividades dentro de los primeros 90 minutos de usar el producto.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R8",
+            "texto": "El sistema debe responder rápidamente para mantener los datos actualizados en la pantalla.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R9",
+            "texto": "El sistema debe tener una forma de MDI que permita la visualización de la gráfica y la tabla de datos.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R10",
+            "texto": "El sistema debe mostrar los Eventos en una tabla vertical por tiempo.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        }
+    ],
+    "problemas_entre_requisitos": [
+        {
+            "tipo": "duplicidad",
+            "requisitos": [
+                "R3",
+                "R5"
+            ],
+            "descripcion": "Los requisitos R3 y R5 establecen condiciones incompatibles para la visualización de los datos en una pantalla de 10x10."
+        }
+    ]
+}

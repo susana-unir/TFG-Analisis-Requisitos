@@ -1,0 +1,3 @@
+R1:  All registered customer information shall be stored and maintained in the database  even after the customer cancels their account.
+R2:  Daily usage statistics should be logged  and accessible by the administrator.
+R3: The owner shall have free access to all of the streaming movies.

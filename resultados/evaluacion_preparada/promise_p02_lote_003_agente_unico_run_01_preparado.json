@@ -1,0 +1,136 @@
+{
+  "modelo": "llama3.2:3b",
+  "temperatura": 0.2,
+  "arquitectura": "agente_unico",
+  "caso": "promise_p02_lote_003",
+  "run": 1,
+  "tiempo_ejecucion_segundos": 92.23,
+  "requisitos": [
+    {
+      "id": "R1",
+      "texto": "The product shall be able to support multiple remote users",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": [
+        {
+          "tipo": "ambigüedad",
+          "descripcion": "La expresión \"multiple remote users\" no es clara y no especifica qué tipo de usuarios"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "texto": "The product shall be able support 1000 simultaneous users.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R3",
+      "texto": "The product shall be capable of handling the existing 1000 users. This number is expected to grow 5 times within the next year.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R4",
+      "texto": "The product shall be installed by an untrained realtor   without recourse to separately-printed instructions.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R5",
+      "texto": "90% of untrained realtors shall be able to install the product on their device without printed instructions",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R6",
+      "texto": "The product is expected to run on Windows CE and Palm operating systems.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R7",
+      "texto": "Only registered realtors shall be able to access the system.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R8",
+      "texto": "Every user of the system shall be authenticated and authorized.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R9",
+      "texto": "The product shall prevent its data from incorrect data being introduced.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R10",
+      "texto": "The system shall allow a real estate agent to query MLS information",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    }
+  ],
+  "problemas_entre_requisitos": [
+    {
+      "tipo": "contradicción",
+      "requisitos": [
+        "R4",
+        "R5"
+      ],
+      "descripcion": "El requisito R4 establece que un realtor no entrenado puede instalar el producto sin instrucciones, mientras que R5 establece que el 90% de los realtors no entrenados pueden instalar el producto sin instrucciones"
+    }
+  ],
+  "control_textos_promise": {
+    "requisitos_comprobados": 10,
+    "textos_diferentes": 7,
+    "detalle_cambios": [
+      {
+        "id": "R2",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "The product shall be able support 1000 simultaneous users"
+      },
+      {
+        "id": "R3",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "The product shall be capable of handling the existing 1000 users. This number is expected to grow 5 times within the next year"
+      },
+      {
+        "id": "R4",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "The product shall be installed by an untrained realtor   without recourse to separately-printed instructions"
+      },
+      {
+        "id": "R6",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "The product is expected to run on Windows CE and Palm operating systems"
+      },
+      {
+        "id": "R7",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "Only registered realtors shall be able to access the system"
+      },
+      {
+        "id": "R8",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "Every user of the system shall be authenticated and authorized"
+      },
+      {
+        "id": "R9",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "The product shall prevent its data from incorrect data being introduced"
+      }
+    ]
+  }
+}

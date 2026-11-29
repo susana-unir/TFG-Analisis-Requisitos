@@ -1,0 +1,10 @@
+R1:  The average number of recycled parts records per day shall be 50 000.
+R2:  The product shall be able to handle 10 000 concurrent users within 2 years of the initial launch.
+R3:  For estimators  the product shall be able to be operated in a repair facility during dirty and noisy conditions.
+R4: The product shall interface with the ChoiceParts system once per day at approximately 1:00 AM.
+R5: The maintenance of the product will fall within the established corporate maintenance windows.
+R6: The product shall be supported using the corporate support center.
+R7: Product installations and upgrades shall be handled by the middleware technology team within established launch time frames.
+R8: Only adjusters can request recycled parts audit reports. No users without an adjuster role shall request recycled parts audits.
+R9: Only adjusters with a supervisor role can update preferred repair facility ratings. Users without the supervisor role cannot access the repair facility ratings.
+R10: Only collision estimators shall search for recycled parts.  Users without the collision estimator role shall not have access to the search for recycled parts.

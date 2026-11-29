@@ -1,0 +1,10 @@
+R1:  The system shall resolve the zipcode for the street address  city  and state if zipcode is unknown.
+R2: The search radius shall be between 1 and 30 miles
+R3: The system shall locate the preferred repair facility with the highest ratings for the input criteria
+R4: The adjuster shall enter the preferred repair facility on the estimate assignment.
+R5: The adjuster shall be able to override the preferred repair facitlity on the estimate assignment.
+R6: The preferred repair facility shall be returned to the user.
+R7: The system shall return a list of repair facilities within the radius if the preferred repair facility cannot be determined.
+R8: The estimator shall search for available recycled parts using damaged vehicle parts information.
+R9: The estimator shall search for available recycled parts using a list of preferred parts suppliers.
+R10: The system shall search for available recycled parts for the supplied vehicle parts and suppliers.

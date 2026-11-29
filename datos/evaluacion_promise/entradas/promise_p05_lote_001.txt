@@ -1,0 +1,10 @@
+R1: The product must support Internet Explorer 5.5 and above.
+R2: The product must support Mozilla Firefox 1.0 and above.
+R3: The product shall interface with the Choice Parts System.  This provides the feed of recycled parts data.
+R4: The product shall run on the existing hardware for all environments.
+R5: The product shall adhere to the corporate Architecture guidelines
+R6: The product shall comply with corporate User Interface Guidelines
+R7: The product shall comply with corporate color scheme
+R8: The appearance of the product shall appear professional
+R9: The product shall be easy to use by Adjusters and Collision Estimators.  95% of Adjusters and Collision Estimators shall find the product easy to use.
+R10: The product shall increase productivity of Collision Estimators. 80% of the Collision Estimators shall agree their productivity has increase within 1 month of using the product.

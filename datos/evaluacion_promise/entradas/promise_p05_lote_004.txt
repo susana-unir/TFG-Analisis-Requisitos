@@ -1,0 +1,10 @@
+R1: Only valid data shall be entered into the system.  No invalid data shall be entered into the system.
+R2: One insurance company shall not be able to view another insurance companys claim data.
+R3: The product shall free of computer viruses.
+R4: The system shall prevent malicious attacks including denial of service.
+R5: The product must comply with Sarbanes-Oxley.
+R6: The product shall comply with the estimatics laws relating to recycled parts usage.
+R7: The product shall comply with insurance regulations regarding claims processing.
+R8:  The user shall search for the preferred repair facility using vehicle  vehicle location  and radius in miles
+R9:  The vehicle data shall include vehicle year  make  and model
+R10:  The vehicle location shall include street address  city  state  and zipcode

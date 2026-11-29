@@ -1,0 +1,10 @@
+R1: The user shall be able to get driving directions to a selected property
+R2: The user shall be able to download appointments and contact information for clients
+R3: The system shall display clear property images in the search results
+R4: The system shall update or create new property listings in the MLS
+R5: Realtor shall be able to generate a CMA report based on property criteria
+R6: The system shall be able to call the seller or buyer to schedule an appointment
+R7: The realtor shall be notified of new client appointments after automatic synchronization with office system
+R8: The realtor shall be able to retrieve a map showing property locations for a specified area
+R9: The system shall notify the realtor when a seller or buyer responds to an appointment request
+R10: The product shall allow the user to save the property search results.

@@ -1,0 +1,126 @@
+{
+  "modelo": "llama3.2:3b",
+  "temperatura": 0.2,
+  "arquitectura": "agente_unico",
+  "caso": "promise_p01_lote_001",
+  "run": 2,
+  "tiempo_ejecucion_segundos": 95.34,
+  "requisitos": [
+    {
+      "id": "R1",
+      "texto": "The system shall refresh the display every 60 seconds.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": [
+        {
+          "tipo": "ambigüedad",
+          "descripcion": "La expresión \"refresh the display\" no es clara y no especifica qué tipo de actualización se realizará."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "texto": "The application shall match the color of the schema set forth by Department of Homeland Security",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R3",
+      "texto": " If projected  the data must be readable.  On a 10x10 projection screen  90% of viewers must be able to read Event / Activity data from a viewing distance of 30",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R4",
+      "texto": " The product shall be available during normal business hours. As long as the user has access to the client PC  the system will be available 99% of the time during the first six months of operation.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R5",
+      "texto": " If projected  the data must be understandable. On a 10x10 projection screen  90% of viewers must be able to determine that Events or Activities are occuring in current time from a viewing distance of 100",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R6",
+      "texto": "The product shall ensure that it can only be accessed by authorized users.  The product will be able to distinguish between authorized and unauthorized users in all access attempts",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R7",
+      "texto": "The product shall be intuitive and self-explanatory.  :  90% of new users shall be able to start the display of Events or Activities within 90 minutes of using the product.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R8",
+      "texto": "The product shall respond fast to keep up-to-date data in the display.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R9",
+      "texto": "The system shall have a MDI form that allows for the viewing of the graph and the data table.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R10",
+      "texto": "The system shall display Events in a vertical table by time.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    }
+  ],
+  "problemas_entre_requisitos": [
+    {
+      "tipo": "duplicidad",
+      "requisitos": [
+        "R3",
+        "R5"
+      ],
+      "descripcion": "Los requisitos R3 y R5 establecen condiciones incompatibles para la lectura y comprensión de los datos."
+    }
+  ],
+  "control_textos_promise": {
+    "requisitos_comprobados": 10,
+    "textos_diferentes": 5,
+    "detalle_cambios": [
+      {
+        "id": "R3",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "If projected the data must be readable. On a 10x10 projection screen 90% of viewers must be able to read Event / Activity data from a viewing distance of 30"
+      },
+      {
+        "id": "R4",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "The product shall be available during normal business hours. As long as the user has access to the client PC the system will be available 99% of the time during the first six months of operation."
+      },
+      {
+        "id": "R5",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "If projected the data must be understandable. On a 10x10 projection screen 90% of viewers must be able to determine that Events or Activities are occuring in current time from a viewing distance of 100"
+      },
+      {
+        "id": "R6",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "The product shall ensure that it can only be accessed by authorized users. The product will be able to distinguish between authorized and unauthorized users in all access attempts"
+      },
+      {
+        "id": "R7",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "The product shall be intuitive and self-explanatory. : 90% of new users shall be able to start the display of Events or Activities within 90 minutes of using the product."
+      }
+    ]
+  }
+}

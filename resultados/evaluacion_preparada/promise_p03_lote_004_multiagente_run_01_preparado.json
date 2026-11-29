@@ -1,0 +1,163 @@
+{
+  "caso": "promise_p03_lote_004",
+  "arquitectura": "multiagente",
+  "modelo": "llama3.2:3b",
+  "temperatura": 0.2,
+  "run": 1,
+  "tiempo_ejecucion_segundos": 231.27,
+  "resultado": {
+    "requisitos": [
+      {
+        "id": "R1",
+        "texto": "The system shall protect private information in accordance with the organization�s information policy.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R1",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"in accordance with the organization�s information policy\" es ambigua porque no se especifica qué política de información se debe seguir."
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "texto": "The system shall be built such that it is as secure as possible from malicious interference.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R2",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"as secure as possible\" es ambigua porque no se especifica qué nivel de seguridad se debe lograr."
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "texto": "The system shall use the organization�s standard virus protection software to help monitor threats to itself.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R3",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"help monitor threats to itself\" es ambigua porque no se especifica qué tipo de amenazas se debe monitorear."
+          }
+        ]
+      },
+      {
+        "id": "R4",
+        "texto": "A cohort shall be associated to one Program of Study offered by the department.",
+        "tipo": "no funcional",
+        "categoria_no_funcional": "disponibilidad",
+        "problemas": [
+          {
+            "requisito": "R4",
+            "tipo": "incompleto",
+            "descripcion": "Falta información sobre qué tipo de cohort se está refiriendo."
+          }
+        ]
+      },
+      {
+        "id": "R5",
+        "texto": "Program Administrators and Nursing Staff Members shall be able to add a listing of students to a cohort.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R5",
+            "tipo": "incompleto",
+            "descripcion": "Falta información sobre qué tipo de información se debe agregar a la lista de estudiantes."
+          }
+        ]
+      },
+      {
+        "id": "R6",
+        "texto": "Program Administrators and Nursing Staff Members shall be able to add a single student to a cohort",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R6",
+            "tipo": "incompleto",
+            "descripcion": "Falta información sobre qué tipo de información se debe agregar a la lista de estudiantes."
+          }
+        ]
+      },
+      {
+        "id": "R7",
+        "texto": "Students added to a cohort shall be eligible for the cohort�s Program of Study.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R7",
+            "tipo": "incompleto",
+            "descripcion": "Falta información sobre qué tipo de información se debe proporcionar para que los estudiantes estén elegibles para el programa de estudio."
+          }
+        ]
+      },
+      {
+        "id": "R8",
+        "texto": "Program Administrators and Nursing Staff Members shall be able to specify the preferred sequence of classes for a given cohort.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R8",
+            "tipo": "incompleto",
+            "descripcion": "Falta información sobre qué tipo de información se debe proporcionar para especificar la secuencia de clases."
+          }
+        ]
+      },
+      {
+        "id": "R9",
+        "texto": " For each class within a sequence for a cohort  Program Administrators and Nursing Staff Members shall be able to specify which quarter that class will be offered.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R9",
+            "tipo": "incompleto",
+            "descripcion": "Falta información sobre qué tipo de información se debe proporcionar para especificar la secuencia de clases."
+          }
+        ]
+      },
+      {
+        "id": "R10",
+        "texto": " For each class within a sequence for a cohort  Program Administrators and Nursing Staff Members shall be able to specify which quarter that class will be offered.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R10",
+            "tipo": "incompleto",
+            "descripcion": "Falta información sobre qué tipo de información se debe proporcionar para especificar la secuencia de clases."
+          }
+        ]
+      }
+    ],
+    "problemas_entre_requisitos": [
+      {
+        "tipo": "duplicidad",
+        "requisitos": [
+          "R5",
+          "R6"
+        ],
+        "descripcion": "Ambos requisitos expresan la misma obligación de que los Program Administrators y Nursing Staff Members puedan agregar estudiantes a un cohorte."
+      }
+    ]
+  },
+  "control_textos_promise": {
+    "requisitos_comprobados": 10,
+    "textos_diferentes": 1,
+    "detalle_cambios": [
+      {
+        "id": "R10",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "  For each class within a sequence for a cohort  Program Administrators and Nursing Staff Members shall be able to specify which quarter that class will be offered."
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+R1: The Disputes application shall interface with the Cardmember Information Database.  The Cardmember Information Database provides detailed information with regard to a cardmember.  All cardmember detail information must be obtained from the Cardmember Information Database.
+R2: The Disputes applications shall interface with the Merchant Information Database.  The Merchant Information Database provides detailed information with regard to the merchant. All merchant detail information shall be obtained from the Merchant Information Database.
+R3: The Disputes application shall interface with the Letters application.  This will allow the Disputes application to request letters as part of the dispute initiation and dispute follow up process. All letter requests must be sent to the Print Letter Utility application.
+R4: The Disputes application shall interface with the Cardmember Posting and Billing System.  This will allow the Disputes application to request adjustments to cardmember and merchant�s accounts. All adjustment requests must be sent to the Cardmember Posting and Billing System.
+R5: The Disputes application shall ensure that only users with the appropriate access level are allowed to initiate dispute requests.
+R6: Only users with Update access must be able to initiate dispute requests.
+R7: The Disputes application shall ensure that only authorized users are allowed to logon to the application.
+R8:  All authorized users  once authenticated must be able to logon to the Disputes System
+R9: The Disputes System shall generate a User Report that details any new users that have been added and any changes to an existing user�s access level.  The report will be reviewed for auditing purposes.
+R10: All additions of new users and modifications to user�s access shall be recorded on the User Report.

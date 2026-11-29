@@ -1,0 +1,3 @@
+R1: The product shall ensure that only supervisors can view schedule of all callers.The product must ensure that supervisors are allowed to access advertise empty time slots.
+R2:  The interface shall have a simple look. In the interface and usability survey  90% of beta testers must report that the interface is adequately simple.
+R3:  The interface shall be appealing to callers and supervisors. In the interface and usability survey  80% of beta testers must report that the interface is appealing.

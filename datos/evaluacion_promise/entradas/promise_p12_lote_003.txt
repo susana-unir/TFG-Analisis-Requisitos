@@ -1,0 +1,2 @@
+R1: The product shall information Security. The product shall enable privacy by encryption WS-Security and Integrity Checking.
+R2: The product shall have audit capabilities.The product shall store messages for a minimum of one year for audit and transaction tracking purposes.

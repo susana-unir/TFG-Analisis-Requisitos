@@ -1,0 +1,10 @@
+R1: The audit report shall include the number of available recycled parts from the original search results.
+R2:  The audit report shall include the percentage of available recycled parts used in the estimate 
+R3: The audit report shall include the total score of the audit which sums the indivual line items.
+R4: The audit report shall be displayed to the user.
+R5: The audit report shall be available to other adjusters at later points in time.
+R6: The user shall select to view the preferred repair facility ratings.
+R7: The current repair facility ratings shall be displayed to the user.
+R8: The system will display a blank set of ratings if there are not ratings yet defined.
+R9: The user shall enter new ratings based on the audit report
+R10: The ratings shall be from a scale of 1-10

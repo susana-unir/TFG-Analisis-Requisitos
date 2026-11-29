@@ -1,0 +1,10 @@
+R1: Recreation of Inventory Quantity Adjustment for the period of previous 30 days shall take no more than 30min.
+R2: The System shall allow for a minimum of  6 users to work at the same time.
+R3: The System shall utilize currently owned computer equipment.
+R4: The System shall be able to automatically backup business data and restore them on demand.
+R5: The System shall maintain consistent security.  Any changes in user passwords and/or permissions should take affect in all parts of the System.
+R6: The System shall granularly control access rights to all major subsystems.  It should be possible to assign access rights to all subsystems independently.
+R7: The System shall meet all applicable accounting standards.  The final version of the System must successfully pass independent audit performed by a certified auditor.
+R8: The System shall not require additional third party licenses resulting in royalty fees.
+R9: The System shall allow generation of Inventory Quantity Adjustment documents on demand.
+R10: The System shall allow on demand generation of all Inventory Quantity Adjustment documents since certain point of time.

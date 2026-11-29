@@ -1,0 +1,10 @@
+R1: Program Administrators and Nursing Staff Members shall be able to add new classes to a sequence of classes
+R2: Program Administrators and Nursing Staff Members shall be able to add clinical classes or sections to a sequence of classes
+R3:  Program Administrators and Nursing Staff Members shall be able to add a new cohort to the system  identified by start month and year.
+R4: Program Administrators and Nursing Staff Members shall be able to add new classes for the nursing department into the system.
+R5: A class shall be either a non-clinical class or a clinical class.
+R6:  A non-clinical class shall specify the course name  lecture room requirements  and instructor needs.
+R7:  A clinical class shall specify the course name  lecture room requirements  clinical site needs  lecture instructor needs  and clinical lab instructor needs.
+R8: Program Administrators/Nursing Staff Members shall be able to create a new Program of Study.
+R9: A Program of Study shall consist of a program name and listing of required classes (both clinical and non-clinical) that must be completed.
+R10: Program Administrators and Nursing Staff Members shall have the ability to specify which classes are required for a Program of Study

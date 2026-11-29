@@ -1,0 +1,95 @@
+{
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "arquitectura": "agente_unico",
+    "caso": "promise_p09_lote_002",
+    "run": 1,
+    "tiempo_ejecucion_segundos": 84.43,
+    "requisitos": [
+        {
+            "id": "R1",
+            "texto": "If a lead is scored to the high range the system will supply the lead data and score to the enterprise system.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": [
+                {
+                    "tipo": "ambigüedad",
+                    "descripcion": "La expresión \"high range\" es vaga y no medible."
+                }
+            ]
+        },
+        {
+            "id": "R2",
+            "texto": "The leads washing functionality will validate all leads received by the web service for valid data",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R3",
+            "texto": "The leads washing functionality will insert all leads captured by the web service.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R4",
+            "texto": "If the leads score falls within the high average score then it will be process by the ARA functionality.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R5",
+            "texto": "If the leads score falls within the medium average then it will be set for manual verification by an Enrollment Coordinator through the eleads system.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R6",
+            "texto": "If the leads score falls within the low average then it will be returned to the supplying vendor",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R7",
+            "texto": "The leads washing functionality will compile both contact and academic scoring information for a total score.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R8",
+            "texto": "The leads washing functionality will use the parameters supplied by corporate and schools to score part of the lead.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R9",
+            "texto": "The leads washing functionality will return the lead data supplied to the vendor along with the reason of rejection.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R10",
+            "texto": "The leads washing functionality will have an interface in which lead data parameters can be maintained.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        }
+    ],
+    "problemas_entre_requisitos": [
+        {
+            "tipo": "duplicidad",
+            "requisitos": [
+                "R2",
+                "R3"
+            ],
+            "descripcion": "Los requisitos R2 y R3 expresan la misma obligación de validar y insertar leads, sin condiciones incompatibles."
+        }
+    ]
+}

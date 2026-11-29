@@ -1,0 +1,10 @@
+R1: The estimator shall search by zipcode with a radius of 30 miles if no parts are found for the preferred parts suppliers
+R2: The system shall retain the available recycled parts and suppliers returned from the search.
+R3: The available recycled parts information and their suppliers shall be returned to the user.
+R4: The estimator shall apply selected recycled parts to the collision estimate.
+R5: The estimator shall not apply recycled parts to the collision estimate if no available parts are returned.
+R6: The adjuster shall review the collision estimate.
+R7: The adjuster shall request a recycled parts audit of the collision estimate.
+R8: The recycled parts search results provided to the estimator shall be retrieved by the system.
+R9: The system shall generate an audit report based on the available recycled parts and the collision estimate.
+R10: The audit report shall include the total number of recycled parts used in the estimate.

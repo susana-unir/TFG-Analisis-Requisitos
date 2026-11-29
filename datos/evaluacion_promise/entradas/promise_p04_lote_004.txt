@@ -1,0 +1,10 @@
+R1: The Disputes System must be accessible by both internal and external users.
+R2: The Disputes System must prevent users from accessing any dispute cases that do not belong to their cardholder base.
+R3: The Disputes System will facilitate direct data entry of a dispute case via a user interface that supports real time responses to the users.
+R4: The Disputes System must provide different levels of access with regard to disputes case initiation and follow-up actions.
+R5: The Disputes System shall provide view access capability for authorized users of the application.
+R6: The Disputes System shall provide update access capability for authorized users of the application.
+R7: The Disputes System must allow the users to select disputable transactions (based on the age of the transaction) from a user interface and initiate a dispute (ticket retrieval request or chargeback notification) on the selected transaction.
+R8: The Disputes System must provide the user the ability to initiate a single dispute case on multiple transactions that belong to a single merchant.
+R9: The Disputes System will provide the user the ability to create or initiate a ticket retrieval request.   As part of ticket retrieval creation process the system must prompt the user to enter all the required information to create the ticket retrieval request.  The ticket retrieval request is a document that is sent to merchant inquiring the validity of a transaction.
+R10: The Disputes System must allow the user to create three unique types of ticket retrieval requests.  The three types of ticket retrieval requests are (1) Request for original receipt (2) Request for a copy of the receipt or (3) Request for a portfolio. A portfolio consists of documentation that would provide proof of a purchase such as the documentation that is received from a car rental agency that is more than a sales receipt.

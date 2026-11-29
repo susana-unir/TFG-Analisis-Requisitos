@@ -1,0 +1,5 @@
+R1: The Dispute System shall provide the users with the ability to follow up on a dispute case via follow-up actions.  The list of available follow up actions for a given dispute case must be filtered by the status of the case and the access level of the user.
+R2:  The Disputes System shall record the name of the user and the date for any activity that creates or modifies the disputes case in the system.  A detailed history of the actions taken on the case  including the date and the user that performed the action must be maintained for auditing purposes.
+R3:  For any systematic (non-user initiated) action that occurs on a case such as the disputes aging process  a case activity will be generated.  Upon the next logon the user that initiated the dispute case must be notified that a systematic action has occurred on the dispute case.
+R4: All letter requests must be formatted according to guidelines specified by the Print Letter Utility system.
+R5: Any disputes cases that have been closed for over 6 months must be purged from the online disputes database.

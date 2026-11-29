@@ -1,0 +1,10 @@
+R1: The look and feel of the system shall conform to the user interface standards of the smart device.
+R2:  The user interface shall have standard menus  buttons for navigation
+R3: The system shall have a professional appearance
+R4: The product shall have a consistent color scheme and fonts.
+R5: The system shall be used by realtors with no training.
+R6: The system shall be intuitive and self explanatory.
+R7: The product shall be easy for a realtor to learn.
+R8: The product shall use symbols and words that are naturally understandable by the realtor community.
+R9: The product shall produce search results in an acceptable time
+R10: The search results shall be returned no later 30      seconds  after the user has entered the search criteria

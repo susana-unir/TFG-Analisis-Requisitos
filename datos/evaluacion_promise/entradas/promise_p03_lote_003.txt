@@ -1,0 +1,10 @@
+R1: The system shall interface with the faculty central server.
+R2: The system shall interface with the student master server.
+R3: We must be able to interface with any HTML browser.
+R4: Only authorized users shall have access to clinical site information.
+R5: Program Administrators/Nursing Staff Members are the only people who shall have access to clinical site details.
+R6: Only authorized users shall have access to students� personal information.
+R7: Dr Susan Poslusny and Dr Julie Donalek are the only people who shall have access to students� personal information.
+R8: Only authorized users shall have access to the portion of the system that interfaces with CampusConnect.
+R9: Fit Criterion: Dr Susan Poslusny and Karen Sysol are the only people who shall have access to the final class section scheduling for the system that interfaces with CampusConnect.
+R10: The system shall have basic data integrity checking to reduce the possibility of incorrect or invalid data being introduced.

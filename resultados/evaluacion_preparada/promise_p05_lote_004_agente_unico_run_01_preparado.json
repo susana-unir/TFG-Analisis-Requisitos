@@ -1,0 +1,151 @@
+{
+  "modelo": "llama3.2:3b",
+  "temperatura": 0.2,
+  "arquitectura": "agente_unico",
+  "caso": "promise_p05_lote_004",
+  "run": 1,
+  "tiempo_ejecucion_segundos": 84.55,
+  "requisitos": [
+    {
+      "id": "R1",
+      "texto": "Only valid data shall be entered into the system.  No invalid data shall be entered into the system.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": [
+        {
+          "tipo": "ambigüedad",
+          "descripcion": "La expresión \"datos válidos\" no está definida con claridad"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "texto": "One insurance company shall not be able to view another insurance companys claim data.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R3",
+      "texto": "The product shall free of computer viruses.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R4",
+      "texto": "The system shall prevent malicious attacks including denial of service.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R5",
+      "texto": "The product must comply with Sarbanes-Oxley.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R6",
+      "texto": "The product shall comply with the estimatics laws relating to recycled parts usage.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R7",
+      "texto": "The product shall comply with insurance regulations regarding claims processing.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R8",
+      "texto": " The user shall search for the preferred repair facility using vehicle  vehicle location  and radius in miles",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R9",
+      "texto": " The vehicle data shall include vehicle year  make  and model",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R10",
+      "texto": " The vehicle location shall include street address  city  state  and zipcode",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    }
+  ],
+  "problemas_entre_requisitos": [
+    {
+      "tipo": "duplicidad",
+      "requisitos": [
+        "R1",
+        "R3"
+      ],
+      "descripcion": "Los requisitos R1 y R3 establecen condiciones incompatibles"
+    }
+  ],
+  "control_textos_promise": {
+    "requisitos_comprobados": 10,
+    "textos_diferentes": 10,
+    "detalle_cambios": [
+      {
+        "id": "R1",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "Solo datos válidos deben ser ingresados en el sistema. No datos inválidos deben ser ingresados en el sistema."
+      },
+      {
+        "id": "R2",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "Un solo proveedor de seguros no podrá visualizar los datos de reclamaciones de otro proveedor de seguros."
+      },
+      {
+        "id": "R3",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "El producto debe estar libre de virus informáticos."
+      },
+      {
+        "id": "R4",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "El sistema debe prevenir ataques maliciosos, incluyendo denegación de servicio."
+      },
+      {
+        "id": "R5",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "El producto debe cumplir con la Ley Sarbanes-Oxley."
+      },
+      {
+        "id": "R6",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "El producto debe cumplir con las leyes estadísticas relacionadas con el uso de partes recicladas."
+      },
+      {
+        "id": "R7",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "El producto debe cumplir con las regulaciones de la industria de la seguros sobre el procesamiento de reclamaciones."
+      },
+      {
+        "id": "R8",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "El usuario debe buscar el centro de reparación preferido utilizando la ubicación del vehículo y el radio en millas."
+      },
+      {
+        "id": "R9",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "Los datos del vehículo deben incluir el año, marca y modelo del vehículo."
+      },
+      {
+        "id": "R10",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "La ubicación del vehículo debe incluir la dirección, ciudad, estado y código postal."
+      }
+    ]
+  }
+}

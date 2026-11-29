@@ -1,0 +1,131 @@
+{
+  "modelo": "llama3.2:3b",
+  "temperatura": 0.2,
+  "arquitectura": "agente_unico",
+  "caso": "promise_p06_lote_004",
+  "run": 1,
+  "tiempo_ejecucion_segundos": 127.91,
+  "requisitos": [
+    {
+      "id": "R1",
+      "texto": "The product must be designed using Design Patterns and coding best practices.  90% of maintenance software developers are able to integrate new functionality into the product with 2 working days.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": [
+        {
+          "tipo": "ambigüedad",
+          "descripcion": "La expresión \"90% de mantenimiento de software desarrolladores\" es ambigua, ya que no se especifica qué tipo de desarrollo se refiere."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "texto": "The product must be highly configurable for use with various database management systems for the end users.  80% of end users are able to integrate new database management systems with the product without changing the product�s software code.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": [
+        {
+          "tipo": "ambigüedad",
+          "descripcion": "La expresión \"80% de usuarios finales\" es ambigua, ya que no se especifica qué tipo de usuarios se refiere."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "texto": "Maintenance releases will be offered to customers once a year.  The releases shall take no longer than 5 minutes for 80% of the customer base to install.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R4",
+      "texto": "Every registered user will have access to the product�s support site via the Internet.  70% of registered users shall find a solution to their problem within 5 minutes of using the support site.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": [
+        {
+          "tipo": "ambigüedad",
+          "descripcion": "La expresión \"5 minutos\" es ambigua, ya que no se especifica qué tipo de tiempo se refiere (tiempo real o tiempo de espera)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "texto": "The customer shall be able to easily integrate new building maps with the product throughout the product�s lifecycle.  Integration of new maps with the product shall be possible with little to no support from product support staff.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R6",
+      "texto": " The product shall be translated into foreign languages other than the target market countries� languages in future releases.  For each emerging target market  it shall take no more than 5 days to configure the product for that market�s language.",
+      "tipo": "no funcional",
+      "categoria_no_funcional": "disponibilidad",
+      "problemas": []
+    },
+    {
+      "id": "R7",
+      "texto": " The product is expected to integrate with multiple database management systems.  The product will operate with Oracle  SQL Server  DB2  MySQL  HSQL  and MS Access.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R8",
+      "texto": "The product shall be able to be installed in any operating environment within 2 days.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R9",
+      "texto": "The product shall ensure that only company employees or external users with company-approved user IDs may have product access.  100% of all logons shall be by either company employees or external users with company-approved user IDs.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R10",
+      "texto": "Only managers are able to perform search queries for reservations by user.  100% of all search queries for reservations by user shall be from logons of only management logons.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    }
+  ],
+  "problemas_entre_requisitos": [
+    {
+      "tipo": "duplicidad",
+      "requisitos": [
+        "R3",
+        "R8"
+      ],
+      "descripcion": "Los requisitos R3 y R8 establecen condiciones incompatibles, ya que el R3 establece que las actualizaciones de mantenimiento deben ser ofrecidas a los clientes una vez al año, mientras que el R8 establece que el producto debe ser instalado en cualquier entorno operativo en un plazo de 2 días."
+    }
+  ],
+  "control_textos_promise": {
+    "requisitos_comprobados": 10,
+    "textos_diferentes": 4,
+    "detalle_cambios": [
+      {
+        "id": "R1",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "The product must be designed using Design Patterns and coding best practices. 90% of maintenance software developers are able to integrate new functionality into the product with 2 working days."
+      },
+      {
+        "id": "R2",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "The product must be highly configurable for use with various database management systems for the end users. 80% of end users are able to integrate new database management systems with the product without changing the product�s software code."
+      },
+      {
+        "id": "R6",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "  The product shall be translated into foreign languages other than the target market countries� languages in future releases.  For each emerging target market  it shall take no more than 5 days to configure the product for that market�s language."
+      },
+      {
+        "id": "R7",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "  The product is expected to integrate with multiple database management systems.  The product will operate with Oracle  SQL Server  DB2  MySQL  HSQL  and MS Access."
+      }
+    ]
+  }
+}

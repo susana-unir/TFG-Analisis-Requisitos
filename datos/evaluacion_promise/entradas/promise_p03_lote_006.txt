@@ -1,0 +1,10 @@
+R1: The system shall be able to display a report of needed classes for a given quarter for all cohorts of all programs for Program Administrators/Nursing Staff Members� planning purposes.
+R2:  The report of needed classes shall include (but not be limited to) classes to be offered  number of sections needed  number of labs needed  and room types needed.
+R3: Classes for a given cohort shall not conflict with regards to the time and day that they are offered.
+R4: Program Administrators and Nursing Staff Members shall be able to add a new clinical site into the system.
+R5:  Clinical site information shall include (but not be limited to) the name of the site  contact person  and contact information.
+R6: Program Administrators and Nursing Staff Members shall be able to add a new clinical lab section for an existing clinical class into the System.
+R7:  A clinical lab section shall include the clinical site name  the class  instructor  day and time of the lab.
+R8: Program Administrators and Nursing Staff Members shall be able to add a student who has registered for a clinical class to a clinical lab section for that class.
+R9: The system shall allow a Program Administrator or Nursing staff member to remove a student from a clinical lab section.
+R10: The system shall allow a Program Administrator/Nursing Staff Member to move a student from one clinical lab section to another clinical lab section corresponding to the same clinical class.

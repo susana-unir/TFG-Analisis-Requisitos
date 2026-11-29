@@ -1,0 +1,10 @@
+R1:  When both players have positioned their 5 ships on their defensive grids  the product shall define the status of each player for the first turn.
+R2:  For each turn  the product shall identify one player as offensive status and one player as defensive status.
+R3:  The product shall maintain the status of each player for a turn  either offensive or defensive.
+R4:  At the start of each turn  the product shall notify each player of his or her status.
+R5:  For each turn  the product shall allow the offensive player to define a shot.
+R6:  For each shot  the product shall examine the defensive grid of the defensive player to determine whether the shot was a hit or miss.
+R7:  For each shot  the product shall notify the players whether the shot was a hit or miss.
+R8:  For each shot  the product shall mark the shot as a hit or miss on the defensive grid of the defensive player.
+R9:  For each shot  the product shall mark the shot as a hit or miss on the offensive grid of the offensive player.
+R10:  When the hit results in sinking a ship  the product shall notify the players that the ship was sunk.

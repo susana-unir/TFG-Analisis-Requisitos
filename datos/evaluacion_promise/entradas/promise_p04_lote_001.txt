@@ -1,0 +1,10 @@
+R1: The Disputes application shall comply with the corporate standards for user interface creation for internally and externally used applications.
+R2: All screens created as part of the Disputes application must comply with corporate standards for interface creation.
+R3: The list of dispute cases that are displayed after a search is performed must be color coded for easy identification of dispute cases based upon the dispute case status.
+R4: 100% of the cardmember and merchant services representatives shall use the Disputes application regularly after a 2-day training course.
+R5: 100% of cardmember services representatives shall be able to successfully create a dispute case on the first encounter after completing the training course.
+R6: 100% of merchant services representatives shall be able to successfully perform a follow up action on a dispute case on the first encounter after completing the training course.
+R7: The maximum wait time for a user navigating from one screen to another within the Disputes application shall be no more than 5 seconds.
+R8: The Disputes application shall support 350 concurrent users without any degradation of performance in the application.
+R9:  The Disputes application shall be available 24x7x365  with the exception of the following scheduled maintenance windows.  Monday � Saturday 3:00am to 4:00am EST Sunday 1:00amd to 5:00am EST
+R10: The Disputes application shall interface with the Statement Database. The Statement Database provides the transaction details to the Disputes System. All transaction details must be obtained from the Statement Database

@@ -1,0 +1,3 @@
+R1:  The notification of the game ending will include the reason the game is ended (i.e.  a player has won the game or a player has ended the game).
+R2:  When a game is ended  the product shall allow each player to identify himself or herself as an available player in the list of players.
+R3:  When a game is ended  the product shall allow each player to remove himself or herself from the list of players.

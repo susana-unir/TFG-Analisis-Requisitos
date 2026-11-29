@@ -1,0 +1,10 @@
+R1: If a lead is scored to the high range the system will supply the lead data and score to the enterprise system.
+R2: The leads washing functionality will validate all leads received by the web service for valid data
+R3: The leads washing functionality will insert all leads captured by the web service.
+R4: If the leads score falls within the high average score then it will be process by the ARA functionality.
+R5: If the leads score falls within the medium average then it will be set for manual verification by an Enrollment Coordinator through the eleads system.
+R6: If the leads score falls within the low average then it will be returned to the supplying vendor
+R7: The leads washing functionality will compile both contact and academic scoring information for a total score.
+R8: The leads washing functionality will use the parameters supplied by corporate and schools to score part of the lead.
+R9: The leads washing functionality will return the lead data supplied to the vendor along with the reason of rejection.
+R10: The leads washing functionality will have an interface in which lead data parameters can be maintained.

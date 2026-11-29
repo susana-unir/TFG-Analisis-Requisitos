@@ -1,0 +1,95 @@
+{
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "arquitectura": "agente_unico",
+    "caso": "promise_p04_lote_001",
+    "run": 1,
+    "tiempo_ejecucion_segundos": 107.67,
+    "requisitos": [
+        {
+            "id": "R1",
+            "texto": "The Disputes application shall comply with the corporate standards for user interface creation for internally and externally used applications.",
+            "tipo": "no funcional",
+            "categoria_no_funcional": "usabilidad",
+            "problemas": [
+                {
+                    "tipo": "ambigüedad",
+                    "descripcion": "La expresión \"internally and externally used applications\" es vaga y no medible."
+                }
+            ]
+        },
+        {
+            "id": "R2",
+            "texto": "All screens created as part of the Disputes application must comply with corporate standards for interface creation.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R3",
+            "texto": "The list of dispute cases that are displayed after a search is performed must be color coded for easy identification of dispute cases based upon the dispute case status.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R4",
+            "texto": "100% of the cardmember and merchant services representatives shall use the Disputes application regularly after a 2-day training course.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R5",
+            "texto": "100% of cardmember services representatives shall be able to successfully create a dispute case on the first encounter after completing the training course.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R6",
+            "texto": "100% of merchant services representatives shall be able to successfully perform a follow up action on a dispute case on the first encounter after completing the training course.",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R7",
+            "texto": "The maximum wait time for a user navigating from one screen to another within the Disputes application shall be no more than 5 seconds.",
+            "tipo": "no funcional",
+            "categoria_no_funcional": "rendimiento",
+            "problemas": []
+        },
+        {
+            "id": "R8",
+            "texto": "The Disputes application shall support 350 concurrent users without any degradation of performance in the application.",
+            "tipo": "no funcional",
+            "categoria_no_funcional": "disponibilidad",
+            "problemas": []
+        },
+        {
+            "id": "R9",
+            "texto": "The Disputes application shall be available 24x7x365  with the exception of the following scheduled maintenance windows.  Monday � Saturday 3:00am to 4:00am EST Sunday 1:00amd to 5:00am EST",
+            "tipo": "no funcional",
+            "categoria_no_funcional": "disponibilidad",
+            "problemas": []
+        },
+        {
+            "id": "R10",
+            "texto": "The Disputes application shall interface with the Statement Database. The Statement Database provides the transaction details to the Disputes System. All transaction details must be obtained from the Statement Database",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        }
+    ],
+    "problemas_entre_requisitos": [
+        {
+            "tipo": "contradicción",
+            "requisitos": [
+                "R4",
+                "R5"
+            ],
+            "descripcion": "Los requisitos R4 y R5 establecen condiciones incompatibles: el uso regular de la aplicación después de un curso de 2 días y la capacidad de crear un caso de disputa en el primer intento."
+        }
+    ]
+}

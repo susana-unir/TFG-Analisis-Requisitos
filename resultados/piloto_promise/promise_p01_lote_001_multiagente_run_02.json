@@ -1,0 +1,140 @@
+{
+    "caso": "promise_p01_lote_001",
+    "arquitectura": "multiagente",
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "run": 2,
+    "tiempo_ejecucion_segundos": 251.12,
+    "resultado": {
+        "requisitos": [
+            {
+                "id": "R1",
+                "texto": "The system shall refresh the display every 60 seconds.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R1",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'cada 60 segundos' no incluye un criterio para medir el tiempo, lo que puede interpretarse de diferentes maneras."
+                    }
+                ]
+            },
+            {
+                "id": "R2",
+                "texto": "The application shall match the color of the schema set forth by Department of Homeland Security",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": []
+            },
+            {
+                "id": "R3",
+                "texto": "If projected the data must be readable. On a 10x10 projection screen 90% of viewers must be able to read Event / Activity data from a viewing distance of 30",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R3",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión '90% de viewers' no incluye un criterio para medir la cantidad de personas, lo que puede interpretarse de diferentes maneras."
+                    }
+                ]
+            },
+            {
+                "id": "R4",
+                "texto": "The product shall be available during normal business hours. As long as the user has access to the client PC the system will be available 99% of the time during the first six months of operation.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "disponibilidad",
+                "problemas": [
+                    {
+                        "requisito": "R4",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué sucede cuando el usuario no tiene acceso a la PC del cliente."
+                    }
+                ]
+            },
+            {
+                "id": "R5",
+                "texto": "If projected the data must be understandable. On a 10x10 projection screen 90% of viewers must be able to determine that Events or Activities are occuring in current time from a viewing distance of 100",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R5",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión '90% de viewers' no incluye un criterio para medir la cantidad de personas, lo que puede interpretarse de diferentes maneras."
+                    }
+                ]
+            },
+            {
+                "id": "R6",
+                "texto": "The product shall ensure that it can only be accessed by authorized users. The product will be able to distinguish between authorized and unauthorized users in all access attempts",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": []
+            },
+            {
+                "id": "R7",
+                "texto": "The product shall be intuitive and self-explanatory. 90% of new users shall be able to start the display of Events or Activities within 90 minutes of using the product.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R7",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión '90 minutos' no incluye un criterio para medir el tiempo, lo que puede interpretarse de diferentes maneras."
+                    }
+                ]
+            },
+            {
+                "id": "R8",
+                "texto": "The product shall respond fast to keep up-to-date data in the display.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R8",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué sucede cuando el sistema no puede mantenerse actualizado con datos en tiempo real."
+                    }
+                ]
+            },
+            {
+                "id": "R9",
+                "texto": "The system shall have a MDI form that allows for the viewing of the graph and the data table.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R9",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué sucede cuando el sistema no puede mostrar la gráfica y la tabla de datos."
+                    }
+                ]
+            },
+            {
+                "id": "R10",
+                "texto": "The system shall display Events in a vertical table by time.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R10",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué sucede cuando el sistema no puede mostrar los eventos en la tabla vertical por tiempo."
+                    }
+                ]
+            }
+        ],
+        "problemas_entre_requisitos": [
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R1",
+                    "R2"
+                ],
+                "descripcion": "Ambos requisitos expresan la necesidad de que el sistema actualice la pantalla cada 60 segundos, lo que indica una duplicidad en la acción y finalidad de los requisitos."
+            }
+        ]
+    }
+}

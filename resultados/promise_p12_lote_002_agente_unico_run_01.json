@@ -1,0 +1,95 @@
+{
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "arquitectura": "agente_unico",
+    "caso": "promise_p12_lote_002",
+    "run": 1,
+    "tiempo_ejecucion_segundos": 81.8,
+    "requisitos": [
+        {
+            "id": "R1",
+            "texto": "The product shall be available 99% of the time",
+            "tipo": "no funcional",
+            "categoria_no_funcional": "disponibilidad",
+            "problemas": [
+                {
+                    "tipo": "ambigüedad",
+                    "descripcion": "La expresión '99% de tiempo' es ambigua, ya que no especifica si se refiere a un período de tiempo determinado o a un promedio de disponibilidad"
+                }
+            ]
+        },
+        {
+            "id": "R2",
+            "texto": "The product shall be robust",
+            "tipo": "no funcional",
+            "categoria_no_funcional": "robustez",
+            "problemas": []
+        },
+        {
+            "id": "R3",
+            "texto": "The product shall be robust with fault tolerance",
+            "tipo": "no funcional",
+            "categoria_no_funcional": "robustez",
+            "problemas": []
+        },
+        {
+            "id": "R4",
+            "texto": "The product shall be able to process all transactions",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R5",
+            "texto": "The product shall be platform independent",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R6",
+            "texto": "The product shall interface CSR and Datastream",
+            "tipo": "funcional",
+            "categoria_no_funcional": null,
+            "problemas": []
+        },
+        {
+            "id": "R7",
+            "texto": "The product shall continue to operate during upgrade change or new resource addition",
+            "tipo": "no funcional",
+            "categoria_no_funcional": "disponibilidad",
+            "problemas": []
+        },
+        {
+            "id": "R8",
+            "texto": "The product shall be updated on a regular basis",
+            "tipo": "no funcional",
+            "categoria_no_funcional": "actualización",
+            "problemas": []
+        },
+        {
+            "id": "R9",
+            "texto": "The product shall operate with every platform",
+            "tipo": "no funcional",
+            "categoria_no_funcional": "compatibilidad",
+            "problemas": []
+        },
+        {
+            "id": "R10",
+            "texto": "The product shall have security",
+            "tipo": "no funcional",
+            "categoria_no_funcional": "seguridad",
+            "problemas": []
+        }
+    ],
+    "problemas_entre_requisitos": [
+        {
+            "tipo": "duplicidad",
+            "requisitos": [
+                "R7",
+                "R8"
+            ],
+            "descripcion": "Los requisitos R7 y R8 establecen condiciones incompatibles para la disponibilidad del producto"
+        }
+    ]
+}

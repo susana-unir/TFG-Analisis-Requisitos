@@ -1,0 +1,3 @@
+R1: The RMS System shall have Windows XP look and feel and use GUI futures making its use intuitive.
+R2: The System shall generate Inventory Quantity Adjustment document based on product daily sales data and product formulas.
+R3: The System shall generate Inventory Quantity Adjustment document automatically when daily Product Sales data is available.

@@ -1,0 +1,10 @@
+R1: The product shall remove players who have been inactive for 24 hours from the list of players.
+R2: The product shall allow a player to initiate a game by selecting another available player from the list of players.
+R3:  Once a game is initiated  the product shall display a defensive grid to each player
+R4:  Once a game is initiated  the product shall display an offensive grid to each player.
+R5: The product shall prevent a player from viewing the offensive or defensive grids of the other player.
+R6:  Once a game is initiated  the product shall allow each player to position their 5 ships on their respective defensive grids.
+R7: The product shall allow a player to position ships horizontally on their grid.
+R8: The product shall allow the player to position ships vertically on their grid.
+R9: The product shall allow the player to position ships diagonally on their grid
+R10: The product shall prevent the player from overlapping ships on their grid.

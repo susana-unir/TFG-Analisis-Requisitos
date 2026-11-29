@@ -1,0 +1,151 @@
+{
+  "modelo": "llama3.2:3b",
+  "temperatura": 0.2,
+  "arquitectura": "agente_unico",
+  "caso": "promise_p07_lote_002",
+  "run": 1,
+  "tiempo_ejecucion_segundos": 90.73,
+  "requisitos": [
+    {
+      "id": "R1",
+      "texto": "The IQA subsystem shall take into account current inventory status and adjust inventory of substitutionary ingredients accordingly.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": [
+        {
+          "tipo": "ambigüedad",
+          "descripcion": "La expresión \"adecuadamente\" no incluye un criterio medible."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "texto": " The System shall allow entering  storing and modifying product formulas.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R3",
+      "texto": " Product formulas shall allow use of semi-products  which have own formulas.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R4",
+      "texto": "Product formula ingredients shall allow defining substitutionary ingredients.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R5",
+      "texto": "Product formula substitutionary ingredients shall be entered automatically by the PFE subsystem.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R6",
+      "texto": "Formula substitutionary ingredients shall be kept in persisted order",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R7",
+      "texto": " Product shall allow entering  storing and modifying product menus used by POS terminals.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R8",
+      "texto": "PME Subsystem shall allow building product menus based on the list of products kept in the accounting system.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R9",
+      "texto": "PME Subsystem shall allow keeping submenus within menus and products within submenus in a managed and persisted order.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R10",
+      "texto": "PME Subsystem shall allow for a product to exist in more than one submenu",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    }
+  ],
+  "problemas_entre_requisitos": [
+    {
+      "tipo": "duplicidad",
+      "requisitos": [
+        "R1",
+        "R4"
+      ],
+      "descripcion": "Los requisitos R1 y R4 expresan la misma obligación de ajustar el inventario de ingredientes sustitutivos de manera adecuada."
+    }
+  ],
+  "control_textos_promise": {
+    "requisitos_comprobados": 10,
+    "textos_diferentes": 10,
+    "detalle_cambios": [
+      {
+        "id": "R1",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "El subsystem IQA debe considerar el estado actual del inventario y ajustar el inventario de ingredientes sustitutivos de manera adecuada."
+      },
+      {
+        "id": "R2",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "El sistema debe permitir ingresar, almacenar y modificar fórmulas de productos."
+      },
+      {
+        "id": "R3",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "Las fórmulas de productos deben permitir el uso de semi-productos que tienen sus propias fórmulas."
+      },
+      {
+        "id": "R4",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "Las ingredientes de las fórmulas de productos deben permitir definir ingredientes sustitutivos."
+      },
+      {
+        "id": "R5",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "Los ingredientes sustitutivos de las fórmulas de productos deben ser ingresados automáticamente por el subsystem PFE."
+      },
+      {
+        "id": "R6",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "Los ingredientes sustitutivos de las fórmulas deben ser mantenidos en orden persistente."
+      },
+      {
+        "id": "R7",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "El producto debe permitir ingresar, almacenar y modificar menús de productos utilizados por terminales POS."
+      },
+      {
+        "id": "R8",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "El subsystem PME debe permitir construir menús de productos basados en la lista de productos manteniendo el sistema de cuentas."
+      },
+      {
+        "id": "R9",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "El subsystem PME debe permitir mantener submenús dentro de menús y productos dentro de submenús en un orden administrado y persistente."
+      },
+      {
+        "id": "R10",
+        "tipo_cambio": "contenido_o_puntuacion",
+        "texto_devuelto_por_modelo": "El subsystem PME debe permitir que un producto exista en más de un submenu."
+      }
+    ]
+  }
+}

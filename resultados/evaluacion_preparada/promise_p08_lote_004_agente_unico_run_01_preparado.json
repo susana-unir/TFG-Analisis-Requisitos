@@ -1,0 +1,116 @@
+{
+  "modelo": "llama3.2:3b",
+  "temperatura": 0.2,
+  "arquitectura": "agente_unico",
+  "caso": "promise_p08_lote_004",
+  "run": 1,
+  "tiempo_ejecucion_segundos": 83.95,
+  "requisitos": [
+    {
+      "id": "R1",
+      "texto": " All movies shall be streamed on demand  at any time of the day.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": [
+        {
+          "tipo": "ambigüedad",
+          "descripcion": "La expresión 'any time of the day' es vaga y no medible."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "texto": "The website shall continue to operate if the streaming server goes down.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R3",
+      "texto": "The website shall continue to operate if the payment gateway goes down.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R4",
+      "texto": "The streaming server will support 50 simultaneous streaming connections.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R5",
+      "texto": "The streaming server will support a maximum of 700 movies; new servers can be added to support more movies.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R6",
+      "texto": " The server will support a maximum of 1 000 simultaneous users.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R7",
+      "texto": " The website shall be capable of supporting 100 000 customers.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R8",
+      "texto": "The product shall be expected to operate within the maximum maintenance budget for a minimum of 2 years.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R9",
+      "texto": "All aspects of the website shall be accessed by a web browser over the Internet.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R10",
+      "texto": "The same hardware supporting the current website will be used to support the new system.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    }
+  ],
+  "problemas_entre_requisitos": [
+    {
+      "tipo": "duplicidad",
+      "requisitos": [
+        "R2",
+        "R3"
+      ],
+      "descripcion": "Los requisitos R2 y R3 establecen condiciones incompatibles: si el servidor de streaming se cae, el sitio web debe seguir operando, pero si el gateway de pago se cae, el sitio web también debe seguir operando."
+    }
+  ],
+  "control_textos_promise": {
+    "requisitos_comprobados": 10,
+    "textos_diferentes": 3,
+    "detalle_cambios": [
+      {
+        "id": "R1",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "All movies shall be streamed on demand at any time of the day."
+      },
+      {
+        "id": "R6",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "The server will support a maximum of 1 000 simultaneous users."
+      },
+      {
+        "id": "R7",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "The website shall be capable of supporting 100 000 customers."
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+R1:  Velkat staff will be available for phone support between 7am-7pm  M-F to provide technical support to the Izogn administrators.
+R2: The product shall be able to be installed in the specified environment within 1 working day.
+R3: Only registered customers can purchase streaming movies.
+R4:  A customer can only stream a movie if they purchased it  and are within the 2 day viewing period.
+R5: Only authorized personnel can access customer records in the database.
+R6: Only administrators can activate a pre-paid card.
+R7: Only authorized personnel can access sales information.
+R8: The website shall prevent its data from being corrupted when incorrect data is entered in.
+R9:  The website shall protect itself from intentional abuse  and notify the administrator at all occurrences.
+R10: Data integrity scripts will be run on a weekly basis to verify the integrity of the database.

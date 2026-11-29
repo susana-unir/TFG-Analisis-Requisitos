@@ -1,0 +1,10 @@
+R1: Website shall allow the Izogn administrator to approve a review posted by a customer.
+R2: System will allow customers to pay for a streaming movie with a pre-paid card.
+R3:  Website shall allow customers to purchase pre-paid cards of $5  $10  or $20 value either by credit card or mail-in payment option.
+R4:  System shall automatically update the main page of the website every Friday  and show the 4 latest movies that have been added to the website.
+R5: System shall allow users to update their billing and contact information via the �My Account� section of the website.
+R6:  Pre-paid cards shall be distributed via email  or via a printed paper card.
+R7: Only registered customers can purchase streaming movies.
+R8:  Movies can only be streamed if the customer has purchased a movie  and is within the 2-day time period to stream the movie.
+R9: Website must be able to support free trial periods with various parameters set by the Izogn Manager.
+R10:  All streaming movie sales will be logged in the database  and accessible by the administrator.

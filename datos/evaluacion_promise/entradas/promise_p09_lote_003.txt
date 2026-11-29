@@ -1,0 +1,4 @@
+R1: The leads washing functionality will verify the users authentication and rights to make parameter updates.
+R2: The leads washing functionality will store any potential lead duplicates returned by the enterprise system.
+R3: Prior to submitting the lead to the enterprise system the leads washing functionality will assign the lead to an admissions rep.
+R4: The leads washing functionality shall receive a period list of available reps from the enterprise system.

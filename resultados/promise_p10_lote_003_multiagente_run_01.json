@@ -1,0 +1,190 @@
+{
+    "caso": "promise_p10_lote_003",
+    "arquitectura": "multiagente",
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "run": 1,
+    "tiempo_ejecucion_segundos": 404.51,
+    "resultado": {
+        "requisitos": [
+            {
+                "id": "R1",
+                "texto": "The product shall remove players who have been inactive for 24 hours from the list of players.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R1",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"24 horas\" no incluye un criterio para medir el tiempo de inactividad, lo que puede generar interpretaciones diferentes."
+                    }
+                ]
+            },
+            {
+                "id": "R2",
+                "texto": "The product shall allow a player to initiate a game by selecting another available player from the list of players.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": []
+            },
+            {
+                "id": "R3",
+                "texto": "Once a game is initiated the product shall display a defensive grid to each player",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": []
+            },
+            {
+                "id": "R4",
+                "texto": "Once a game is initiated the product shall display an offensive grid to each player.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": []
+            },
+            {
+                "id": "R5",
+                "texto": "The product shall prevent a player from viewing the offensive or defensive grids of the other player.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R5",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"offensive or defensive grids\" no incluye un criterio para determinar qué tipo de gráficos se refiere, lo que puede generar ambigüedad."
+                    }
+                ]
+            },
+            {
+                "id": "R6",
+                "texto": "Once a game is initiated the product shall allow each player to position their 5 ships on their respective defensive grids.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R6",
+                        "tipo": "incompleto",
+                        "descripcion": "La expresión \"position their 5 ships\" no incluye información sobre qué tipo de movimiento se refiere (horizontal, vertical o diagonal), lo que hace que sea difícil comprender el requisito."
+                    }
+                ]
+            },
+            {
+                "id": "R7",
+                "texto": "The product shall allow a player to position ships horizontally on their grid.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R7",
+                        "tipo": "incompleto",
+                        "descripcion": "La expresión \"position ships horizontally\" no incluye información sobre qué tipo de movimiento se refiere (en qué dirección), lo que hace que sea difícil comprender el requisito."
+                    }
+                ]
+            },
+            {
+                "id": "R8",
+                "texto": "The product shall allow the player to position ships vertically on their grid.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R8",
+                        "tipo": "incompleto",
+                        "descripcion": "La expresión \"position ships vertically\" no incluye información sobre qué tipo de movimiento se refiere (en qué dirección), lo que hace que sea difícil comprender el requisito."
+                    }
+                ]
+            },
+            {
+                "id": "R9",
+                "texto": "The product shall allow the player to position ships diagonally on their grid.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R9",
+                        "tipo": "incompleto",
+                        "descripcion": "La expresión \"position ships diagonally\" no incluye información sobre qué tipo de movimiento se refiere (en qué dirección), lo que hace que sea difícil comprender el requisito."
+                    }
+                ]
+            },
+            {
+                "id": "R10",
+                "texto": "The product shall prevent the player from overlapping ships on their grid.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R10",
+                        "tipo": "incompleto",
+                        "descripcion": "La expresión \"prevent the player from overlapping ships\" no incluye información sobre qué tipo de movimiento se refiere (en qué dirección), lo que hace que sea difícil comprender el requisito."
+                    }
+                ]
+            }
+        ],
+        "problemas_entre_requisitos": [
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R1",
+                    "R6"
+                ],
+                "descripcion": "La relación candidata es una duplicidad porque la acción principal es la misma (remover jugadores inactivos) y el objeto sobre el que se realiza la acción es el mismo (lista de jugadores) y la finalidad es esencialmente la misma (mantener la lista actualizada)."
+            },
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R4",
+                    "R8"
+                ],
+                "descripcion": "La relación candidata es una duplicidad porque los requisitos R4 y R8 describen la misma acción (posicionar barcos) sobre el mismo objeto (grid) con la misma finalidad (posicionar barcos en el grid)."
+            },
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R5",
+                    "R8"
+                ],
+                "descripcion": "Las acciones de posicionar barcos (R5) y posicionar barcos en el grid (R8) son idénticas, ya que se trata de la misma acción principal sobre el mismo objeto (grid) con la misma finalidad (posicionar barcos en el grid)."
+            },
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R6",
+                    "R7"
+                ],
+                "descripcion": "La relación candidata duplicidad se confirma porque los requisitos R6 y R7 describen la misma acción (posicionar barcos) sobre el mismo objeto (grid) con la misma finalidad (posicionar barcos en el grid)."
+            },
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R6",
+                    "R8"
+                ],
+                "descripcion": "Los requisitos R6 y R8 describen la misma acción (posicionar barcos) sobre el mismo objeto (grid) con la misma finalidad (posicionar barcos en el grid)."
+            },
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R6",
+                    "R9"
+                ],
+                "descripcion": "La relación candidata duplicidad se confirma porque los requisitos R6 y R9 describen la misma acción (posicionar barcos) sobre el mismo objeto (grid) con la misma finalidad (posicionar barcos en el grid)."
+            },
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R7",
+                    "R9"
+                ],
+                "descripcion": "La relación candidata es una duplicidad porque los requisitos R7 y R9 describen la misma acción (posicionar barcos) sobre el mismo objeto (grid) con la misma finalidad (posicionar barcos en el grid)."
+            },
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R8",
+                    "R9"
+                ],
+                "descripcion": "La relación candidata es una duplicidad porque los requisitos R8 y R9 describen la misma acción (posicionar barcos) sobre el mismo objeto (grid) con la misma finalidad (posicionar barcos en el grid)."
+            }
+        ]
+    }
+}

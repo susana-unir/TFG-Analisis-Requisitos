@@ -1,0 +1,10 @@
+R1: The system shall protect private information in accordance with the organization�s information policy.
+R2: The system shall be built such that it is as secure as possible from malicious interference.
+R3: The system shall use the organization�s standard virus protection software to help monitor threats to itself.
+R4: A cohort shall be associated to one Program of Study offered by the department.
+R5: Program Administrators and Nursing Staff Members shall be able to add a listing of students to a cohort.
+R6: Program Administrators and Nursing Staff Members shall be able to add a single student to a cohort
+R7: Students added to a cohort shall be eligible for the cohort�s Program of Study.
+R8: Program Administrators and Nursing Staff Members shall be able to specify the preferred sequence of classes for a given cohort.
+R9:  For each class within a sequence for a cohort  Program Administrators and Nursing Staff Members shall be able to specify which quarter that class will be offered.
+R10:  For each class within a sequence for a cohort  Program Administrators and Nursing Staff Members shall be able to specify which quarter that class will be offered.

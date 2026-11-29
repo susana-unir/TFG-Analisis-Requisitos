@@ -1,0 +1,116 @@
+{
+  "modelo": "llama3.2:3b",
+  "temperatura": 0.2,
+  "arquitectura": "agente_unico",
+  "caso": "promise_p10_lote_003",
+  "run": 1,
+  "tiempo_ejecucion_segundos": 81.75,
+  "requisitos": [
+    {
+      "id": "R1",
+      "texto": "The product shall remove players who have been inactive for 24 hours from the list of players.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": [
+        {
+          "tipo": "ambigüedad",
+          "descripcion": "La expresión '24 horas' no incluye un criterio medible para determinar el tiempo de inactividad"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "texto": "The product shall allow a player to initiate a game by selecting another available player from the list of players.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R3",
+      "texto": " Once a game is initiated  the product shall display a defensive grid to each player",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R4",
+      "texto": " Once a game is initiated  the product shall display an offensive grid to each player.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R5",
+      "texto": "The product shall prevent a player from viewing the offensive or defensive grids of the other player.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R6",
+      "texto": " Once a game is initiated  the product shall allow each player to position their 5 ships on their respective defensive grids.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R7",
+      "texto": "The product shall allow a player to position ships horizontally on their grid.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R8",
+      "texto": "The product shall allow the player to position ships vertically on their grid.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R9",
+      "texto": "The product shall allow the player to position ships diagonally on their grid",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    },
+    {
+      "id": "R10",
+      "texto": "The product shall prevent the player from overlapping ships on their grid.",
+      "tipo": "funcional",
+      "categoria_no_funcional": null,
+      "problemas": []
+    }
+  ],
+  "problemas_entre_requisitos": [
+    {
+      "tipo": "duplicidad",
+      "requisitos": [
+        "R3",
+        "R4"
+      ],
+      "descripcion": "Los requisitos R3 y R4 establecen condiciones incompatibles para la display de los grids"
+    }
+  ],
+  "control_textos_promise": {
+    "requisitos_comprobados": 10,
+    "textos_diferentes": 3,
+    "detalle_cambios": [
+      {
+        "id": "R3",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "Once a game is initiated the product shall display a defensive grid to each player"
+      },
+      {
+        "id": "R4",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "Once a game is initiated the product shall display an offensive grid to each player."
+      },
+      {
+        "id": "R6",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "Once a game is initiated the product shall allow each player to position their 5 ships on their respective defensive grids."
+      }
+    ]
+  }
+}

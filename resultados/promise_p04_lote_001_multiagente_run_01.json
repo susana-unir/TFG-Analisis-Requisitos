@@ -1,0 +1,143 @@
+{
+    "caso": "promise_p04_lote_001",
+    "arquitectura": "multiagente",
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "run": 1,
+    "tiempo_ejecucion_segundos": 271.37,
+    "resultado": {
+        "requisitos": [
+            {
+                "id": "R1",
+                "texto": "The Disputes application shall comply with the corporate standards for user interface creation for internally and externally used applications.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R1",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'internally and externally used applications' es vaga y no se define qué tipo de aplicaciones se refiere."
+                    }
+                ]
+            },
+            {
+                "id": "R2",
+                "texto": "All screens created as part of the Disputes application must comply with corporate standards for interface creation.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R2",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'interface creation' es vaga y no se define qué tipo de interfaz se refiere."
+                    }
+                ]
+            },
+            {
+                "id": "R3",
+                "texto": "The list of dispute cases that are displayed after a search is performed must be color coded for easy identification of dispute cases based upon the dispute case status.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R3",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre cómo se debe color codificar la lista de casos de disputa."
+                    }
+                ]
+            },
+            {
+                "id": "R4",
+                "texto": "100% of the cardmember and merchant services representatives shall use the Disputes application regularly after a 2-day training course.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R4",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué tipo de representantes cardmember y merchant deben usar la aplicación."
+                    }
+                ]
+            },
+            {
+                "id": "R5",
+                "texto": "100% of cardmember services representatives shall be able to successfully create a dispute case on the first encounter after completing the training course.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R5",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre cómo se debe medir el éxito de la creación de un caso de disputa."
+                    }
+                ]
+            },
+            {
+                "id": "R6",
+                "texto": "100% of merchant services representatives shall be able to successfully perform a follow up action on a dispute case on the first encounter after completing the training course.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R6",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre cómo se debe medir el éxito de la realización de una acción de seguimiento en un caso de disputa."
+                    }
+                ]
+            },
+            {
+                "id": "R7",
+                "texto": "The maximum wait time for a user navigating from one screen to another within the Disputes application shall be no more than 5 seconds.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "rendimiento",
+                "problemas": [
+                    {
+                        "requisito": "R7",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre cómo se debe medir el tiempo de espera para un usuario."
+                    }
+                ]
+            },
+            {
+                "id": "R8",
+                "texto": "The Disputes application shall support 350 concurrent users without any degradation of performance in the application.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "rendimiento",
+                "problemas": [
+                    {
+                        "requisito": "R8",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre cómo se debe medir la degradación de rendimiento en 350 concurrentes."
+                    }
+                ]
+            },
+            {
+                "id": "R9",
+                "texto": "The Disputes application shall be available 24x7x365  with the exception of the following scheduled maintenance windows.  Monday � Saturday 3:00am to 4:00am EST Sunday 1:00amd to 5:00am EST",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "disponibilidad",
+                "problemas": [
+                    {
+                        "requisito": "R9",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué tipo de mantenimiento se considera como 'scheduled maintenance windows'."
+                    }
+                ]
+            },
+            {
+                "id": "R10",
+                "texto": "The Disputes application shall interface with the Statement Database. The Statement Database provides the transaction details to the Disputes System. All transaction details must be obtained from the Statement Database",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R10",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre cómo se debe integrar la aplicación con el Statement Database."
+                    }
+                ]
+            }
+        ],
+        "problemas_entre_requisitos": []
+    }
+}

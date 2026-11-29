@@ -1,0 +1,10 @@
+R1: The system shall display the Events in a graph by time.
+R2: The system shall display Events or Activities.
+R3:  The display shall have two regions:  left 2/3 of the display is graphical  right 1/3 of the display is a data table
+R4: The data displayed in both the nodes within the graph and the rows in the table are MSEL Summary data
+R5: The table side of the display shall be split into 2 regions: sequential and temporal.
+R6: The top 1/4 of the table will hold events that are to occur sequentially.
+R7: The bottom 3/4 of the table will hold events that occur according to its relevance to current time.
+R8: The system shall color code events according to their variance from current time.
+R9: The system shall display data from the Sync Matrix 1.0 and Exercise Management Tool 1.0 applications
+R10: The system shall link Events back to either the Sync Matrix 1.0 or the Exercise Managment Tool 1.0 applications for modifications.

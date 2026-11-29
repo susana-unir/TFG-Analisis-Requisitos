@@ -1,0 +1,164 @@
+{
+    "caso": "promise_p09_lote_002",
+    "arquitectura": "multiagente",
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "run": 1,
+    "tiempo_ejecucion_segundos": 373.41,
+    "resultado": {
+        "requisitos": [
+            {
+                "id": "R1",
+                "texto": "If a lead is scored to the high range the system will supply the lead data and score to the enterprise system.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R1",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"high range\" no está definida con claridad, lo que puede generar interpretaciones diferentes."
+                    }
+                ]
+            },
+            {
+                "id": "R2",
+                "texto": "The leads washing functionality will validate all leads received by the web service for valid data",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": []
+            },
+            {
+                "id": "R3",
+                "texto": "The leads washing functionality will insert all leads captured by the web service.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": []
+            },
+            {
+                "id": "R4",
+                "texto": "If the leads score falls within the high average score then it will be process by the ARA functionality.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R4",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"high average score\" no está definida con claridad, lo que puede generar interpretaciones diferentes."
+                    }
+                ]
+            },
+            {
+                "id": "R5",
+                "texto": "If the leads score falls within the medium average then it will be set for manual verification by an Enrollment Coordinator through the eleads system.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R5",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"medium average\" no está definida con claridad, lo que puede generar interpretaciones diferentes."
+                    }
+                ]
+            },
+            {
+                "id": "R6",
+                "texto": "If the leads score falls within the low average then it will be returned to the supplying vendor",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R6",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"low average\" no está definida con claridad, lo que puede generar interpretaciones diferentes."
+                    }
+                ]
+            },
+            {
+                "id": "R7",
+                "texto": "The leads washing functionality will compile both contact and academic scoring information for a total score.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R7",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"total score\" no está definida con claridad, lo que puede generar interpretaciones diferentes."
+                    }
+                ]
+            },
+            {
+                "id": "R8",
+                "texto": "The leads washing functionality will use the parameters supplied by corporate and schools to score part of the lead.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R8",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"parameters supplied by corporate and schools\" no está definida con claridad, lo que puede generar interpretaciones diferentes."
+                    }
+                ]
+            },
+            {
+                "id": "R9",
+                "texto": "The leads washing functionality will return the lead data supplied to the vendor along with the reason of rejection.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R9",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión \"reason of rejection\" no está definida con claridad, lo que puede generar interpretaciones diferentes."
+                    }
+                ]
+            },
+            {
+                "id": "R10",
+                "texto": "The leads washing functionality will have an interface in which lead data parameters can be maintained.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R10",
+                        "tipo": "incompleto",
+                        "descripcion": "Falta información sobre qué tipo de datos se deben mantener en la interfaz de mantenimiento de parámetros de lead data."
+                    }
+                ]
+            }
+        ],
+        "problemas_entre_requisitos": [
+            {
+                "tipo": "contradicción",
+                "requisitos": [
+                    "R5",
+                    "R6"
+                ],
+                "descripcion": "R5 y R6 no pueden cumplirse simultáneamente, ya que si el puntaje de la lead cae dentro del rango de puntaje medio, se enviará a la función de verificación manual, pero si cae dentro del rango de puntaje bajo, se enviará de regreso al proveedor."
+            },
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R4",
+                    "R5"
+                ],
+                "descripcion": "Ambos requisitos expresan la misma funcionalidad de 'procesar' las leads en función de su puntuación, con la misma acción principal de 'procesar' y el mismo objeto sobre el que se realiza la acción, 'leads'. La finalidad es esencialmente la misma, ya que ambos requisitos buscan procesar y evaluar la puntuación de las leads."
+            },
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R6",
+                    "R7"
+                ],
+                "descripcion": "Ambos requisitos expresan la misma funcionalidad de 'compilar' y 'evaluar' la información de las leads, con la misma acción principal de 'compilar' y el mismo objeto sobre el que se realiza la acción, 'leads'. La finalidad es esencialmente la misma, ya que ambos requisitos buscan compilar y evaluar la información de las leads."
+            },
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R8",
+                    "R9"
+                ],
+                "descripcion": "Ambos requisitos expresan la misma funcionalidad de 'procesar' y 'regresar' la información de las leads, con la misma acción principal de 'procesar' y el mismo objeto sobre el que se realiza la acción, 'leads'. La finalidad es esencialmente la misma, ya que ambos requisitos buscan procesar y regresar la información de las leads."
+            }
+        ]
+    }
+}

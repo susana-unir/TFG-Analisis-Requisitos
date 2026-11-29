@@ -1,0 +1,10 @@
+R1: The IQA subsystem shall take into account current inventory status and adjust inventory of substitutionary ingredients accordingly.
+R2:  The System shall allow entering  storing and modifying product formulas.
+R3:  Product formulas shall allow use of semi-products  which have own formulas.
+R4: Product formula ingredients shall allow defining substitutionary ingredients.
+R5: Product formula substitutionary ingredients shall be entered automatically by the PFE subsystem.
+R6: Formula substitutionary ingredients shall be kept in persisted order
+R7:  Product shall allow entering  storing and modifying product menus used by POS terminals.
+R8: PME Subsystem shall allow building product menus based on the list of products kept in the accounting system.
+R9: PME Subsystem shall allow keeping submenus within menus and products within submenus in a managed and persisted order.
+R10: PME Subsystem shall allow for a product to exist in more than one submenu

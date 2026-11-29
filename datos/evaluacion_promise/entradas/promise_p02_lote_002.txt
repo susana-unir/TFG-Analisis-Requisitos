@@ -1,0 +1,10 @@
+R1: The product shall generate a CMA report in an acceptable time.
+R2: The CMA report shall be returned no later 60 seconds after the user has entered the CMA report criteria.
+R3: The product shall synchronize contacts and appointments in an acceptable time.
+R4: The product shall synchronize with the office system every hour.
+R5:  The product shall be available for use 24 hours per day  365 days  per year
+R6:  Out of 1000 accesses to the system  the system is available 999 times.
+R7: The product shall operate in offline mode whenever internet connection is unavailable.
+R8:  The product shall allow the user to view previously downloaded search results  CMA reports  and appointments.
+R9: The product shall retain user preferences in the event of a failure.
+R10: 100% of saved user preferences shall be restored when system comes back online.

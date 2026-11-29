@@ -1,0 +1,159 @@
+{
+  "caso": "promise_p06_lote_004",
+  "arquitectura": "multiagente",
+  "modelo": "llama3.2:3b",
+  "temperatura": 0.2,
+  "run": 1,
+  "tiempo_ejecucion_segundos": 303.72,
+  "resultado": {
+    "requisitos": [
+      {
+        "id": "R1",
+        "texto": "The product must be designed using Design Patterns and coding best practices.  90% of maintenance software developers are able to integrate new functionality into the product with 2 working days.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R1",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"90% de maintenance software developers\" es vaga y no se aclara qué tipo de desarrolladores se refiere."
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "texto": "The product must be highly configurable for use with various database management systems for the end users.  80% of end users are able to integrate new database management systems with the product without changing the product�s software code.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R2",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"80% de end users\" es vaga y no se aclara qué tipo de usuarios se refiere."
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "texto": "Maintenance releases will be offered to customers once a year.  The releases shall take no longer than 5 minutes for 80% of the customer base to install.",
+        "tipo": "no funcional",
+        "categoria_no_funcional": "disponibilidad",
+        "problemas": [
+          {
+            "requisito": "R3",
+            "tipo": "incompleto",
+            "descripcion": "Falta información sobre qué tipo de mantenimiento se realizará y qué criterios se utilizarán para determinar si un mantenimiento es necesario."
+          }
+        ]
+      },
+      {
+        "id": "R4",
+        "texto": "Every registered user will have access to the product�s support site via the Internet.  70% of registered users shall find a solution to their problem within 5 minutes of using the support site.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R4",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"5 minutos de using the support site\" es vaga y no se aclara qué tipo de acción se considera como \"using the support site\"."
+          }
+        ]
+      },
+      {
+        "id": "R5",
+        "texto": "The customer shall be able to easily integrate new building maps with the product throughout the product�s lifecycle.  Integration of new maps with the product shall be possible with little to no support from product support staff.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R5",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"little to no support\" es vaga y no se aclara qué tipo de apoyo se considera como \"little to no support\"."
+          }
+        ]
+      },
+      {
+        "id": "R6",
+        "texto": " The product shall be translated into foreign languages other than the target market countries� languages in future releases.  For each emerging target market  it shall take no more than 5 days to configure the product for that market�s language.",
+        "tipo": "no funcional",
+        "categoria_no_funcional": "localización",
+        "problemas": [
+          {
+            "requisito": "R6",
+            "tipo": "incompleto",
+            "descripcion": "Falta información sobre qué tipo de procesos de localización se utilizarán y qué criterios se utilizarán para determinar la prioridad de cada proceso."
+          }
+        ]
+      },
+      {
+        "id": "R7",
+        "texto": " The product is expected to integrate with multiple database management systems.  The product will operate with Oracle  SQL Server  DB2  MySQL  HSQL  and MS Access.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R7",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"Oracle SQL Server DB2 MySQL HSQL MS Access\" es vaga y no se aclara qué tipo de integración se considera como \"integración\"."
+          }
+        ]
+      },
+      {
+        "id": "R8",
+        "texto": "The product shall be able to be installed in any operating environment within 2 days.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R8",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"any operating environment\" es vaga y no se aclara qué tipo de criterios se utilizarán para determinar si un sistema es \"any operating environment\"."
+          }
+        ]
+      },
+      {
+        "id": "R9",
+        "texto": "The product shall ensure that only company employees or external users with company-approved user IDs may have product access.  100% of all logons shall be by either company employees or external users with company-approved user IDs.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R9",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"company-approved user IDs\" es vaga y no se aclara qué tipo de criterios se utilizarán para determinar si un usuario tiene un \"company-approved user ID\"."
+          }
+        ]
+      },
+      {
+        "id": "R10",
+        "texto": "Only managers are able to perform search queries for reservations by user.  100% of all search queries for reservations by user shall be from logons of only management logons.",
+        "tipo": "funcional",
+        "categoria_no_funcional": null,
+        "problemas": [
+          {
+            "requisito": "R10",
+            "tipo": "ambigüedad",
+            "descripcion": "La expresión \"management logons\" es vaga y no se aclara qué tipo de criterios se utilizarán para determinar si un logon es \"management logon\"."
+          }
+        ]
+      }
+    ],
+    "problemas_entre_requisitos": []
+  },
+  "control_textos_promise": {
+    "requisitos_comprobados": 10,
+    "textos_diferentes": 2,
+    "detalle_cambios": [
+      {
+        "id": "R6",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "The product shall be translated into foreign languages other than the target market countries� languages in future releases.  For each emerging target market  it shall take no more than 5 days to configure the product for that market�s language."
+      },
+      {
+        "id": "R7",
+        "tipo_cambio": "solo_espacios",
+        "texto_devuelto_por_modelo": "The product is expected to integrate with multiple database management systems.  The product will operate with Oracle  SQL Server  DB2  MySQL  HSQL  and MS Access."
+      }
+    ]
+  }
+}

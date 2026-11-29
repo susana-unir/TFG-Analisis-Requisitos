@@ -1,0 +1,10 @@
+R1: The system shall use IBM and CCR branding standards. The interface must have one IBM logo and one CCR logo.
+R2: The system shall be displayable on any work computer a CCR user may have. The system interface shall be formatted to display at 800 by 600 pixel resolution.
+R3: The system interface will use CCR nomenclature. The system must use the same nomenclature used in the existing WCS system and reports
+R4: The interface must summarize the data in a fashion that�s appealing to CCR management. Every report type must have at least one high level summary shown in the results dashboard/interface
+R5: The system must use a point and click interface. 100% of all selection and navigation functionality must be able to be activated/selected by either a mouse or a keyboard
+R6: The interface shall be easy to use. 90% of users should be able to successfully use the system to generate a report on their first use. The interface should adhere to IBM usability standards.
+R7: Rreports must be easy to generate. eports must be generated within one button click and exported within one button click (after selecting the report)
+R8: A user shall be able to use the system without instruction after a short amount of time. After one use a user should understand and remember 90% of the system usage and navigation.
+R9: All CCR users shall receive training before the WCS system is deployed. One training session will be held for 100% of CCR users before system deployment (based on a CCR user being available)
+R10: The WCS system shall use appropriate nomenclature and terminology as defined by the Corporate Community Grants organization. All interfaces and reports will undergo usability tests by CCR users.

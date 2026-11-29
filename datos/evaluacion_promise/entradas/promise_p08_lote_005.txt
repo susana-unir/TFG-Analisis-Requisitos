@@ -1,0 +1,10 @@
+R1:  We must be able to interface with the following browsers: IE 5.X  6.0  Netscape 6.x  7.x  8.x and Firefox 1.0.
+R2: Website must interface with the CyberSource API to process credit card transactions.
+R3: Website must be fully operational with MSN TV2.
+R4: Movies shall be encoded and streamed via Windows Media Player 9.0.
+R5: Movies shall be encoded for 56k and 256k streams.
+R6: Promotional updates to the website should take a day to update.
+R7: Izogn Administrator must be able to update the category listings on the website within 2 minutes.
+R8: Izogn Administrator must be able to add new products to the website within 2 minutes.
+R9: The system will provide a 24 hour 800 toll free number for support to its customers.
+R10: The website will provide a help section with answers and solutions to common problems.

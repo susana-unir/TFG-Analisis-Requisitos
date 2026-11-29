@@ -1,0 +1,143 @@
+{
+    "caso": "promise_p02_lote_003",
+    "arquitectura": "multiagente",
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "run": 1,
+    "tiempo_ejecucion_segundos": 259.59,
+    "resultado": {
+        "requisitos": [
+            {
+                "id": "R1",
+                "texto": "The product shall be able to support multiple remote users",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R1",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'multiple remote users' es ambigua porque no se especifica qué tipo de usuarios se refiere (por ejemplo, usuarios remotos con acceso a Internet, usuarios remotos con acceso a un sistema de gestión de propiedades, etc.)."
+                    }
+                ]
+            },
+            {
+                "id": "R2",
+                "texto": "The product shall be able support 1000 simultaneous users.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R2",
+                        "tipo": "incompleto",
+                        "descripcion": "La expresión 'simultaneous users' no se define con claridad. ¿Se refiere a la cantidad de usuarios concurrentes en un momento determinado, o a la cantidad de usuarios que pueden conectarse simultáneamente?"
+                    }
+                ]
+            },
+            {
+                "id": "R3",
+                "texto": "The product shall be capable of handling the existing 1000 users. This number is expected to grow 5 times within the next year.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R3",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'existing 1000 users' es ambigua porque no se especifica qué tipo de usuarios se refiere (por ejemplo, usuarios registrados, usuarios activos, usuarios con acceso a ciertos recursos, etc.)."
+                    }
+                ]
+            },
+            {
+                "id": "R4",
+                "texto": "The product shall be installed by an untrained realtor   without recourse to separately-printed instructions.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "usabilidad",
+                "problemas": [
+                    {
+                        "requisito": "R4",
+                        "tipo": "incompleto",
+                        "descripcion": "La expresión 'separately-printed instructions' no se define con claridad. ¿Se refiere a instrucciones impresas en un documento separado, o a instrucciones que se pueden acceder a través de un recurso en línea?"
+                    }
+                ]
+            },
+            {
+                "id": "R5",
+                "texto": "90% of untrained realtors shall be able to install the product on their device without printed instructions",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "usabilidad",
+                "problemas": [
+                    {
+                        "requisito": "R5",
+                        "tipo": "incompleto",
+                        "descripcion": "La expresión '90% of untrained realtors' no se define con claridad. ¿Se refiere a la cantidad de realtors sin experiencia que pueden instalar el producto, o a la tasa de éxito en la instalación del producto?"
+                    }
+                ]
+            },
+            {
+                "id": "R6",
+                "texto": "The product is expected to run on Windows CE and Palm operating systems.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "compatibilidad",
+                "problemas": [
+                    {
+                        "requisito": "R6",
+                        "tipo": "incompleto",
+                        "descripcion": "La expresión 'Windows CE and Palm operating systems' no se define con claridad. ¿Se refiere a sistemas operativos específicos, o a una lista de sistemas operativos que el producto debe ser compatible con?"
+                    }
+                ]
+            },
+            {
+                "id": "R7",
+                "texto": "Only registered realtors shall be able to access the system.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "seguridad",
+                "problemas": [
+                    {
+                        "requisito": "R7",
+                        "tipo": "incompleto",
+                        "descripcion": "La expresión 'registered realtors' no se define con claridad. ¿Se refiere a realtors registrados en un registro público, o a realtors que han completado un curso de capacitación?"
+                    }
+                ]
+            },
+            {
+                "id": "R8",
+                "texto": "Every user of the system shall be authenticated and authorized.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "seguridad",
+                "problemas": [
+                    {
+                        "requisito": "R8",
+                        "tipo": "incompleto",
+                        "descripcion": "La expresión 'authenticated and authorized' no se define con claridad. ¿Se refiere a la autenticación y autorización de usuarios, o a la verificación de la identidad de los usuarios?"
+                    }
+                ]
+            },
+            {
+                "id": "R9",
+                "texto": "The product shall prevent its data from incorrect data being introduced.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R9",
+                        "tipo": "incompleto",
+                        "descripcion": "La expresión 'incorrect data' no se define con claridad. ¿Se refiere a datos incorrectos introducidos por el usuario, o a datos incorrectos almacenados en la base de datos?"
+                    }
+                ]
+            },
+            {
+                "id": "R10",
+                "texto": "The system shall allow a real estate agent to query MLS information",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R10",
+                        "tipo": "incompleto",
+                        "descripcion": "La expresión 'MLS information' no se define con claridad. ¿Se refiere a información de la lista de propiedades de un mercado local, o a información de un mercado local en general?"
+                    }
+                ]
+            }
+        ],
+        "problemas_entre_requisitos": []
+    }
+}

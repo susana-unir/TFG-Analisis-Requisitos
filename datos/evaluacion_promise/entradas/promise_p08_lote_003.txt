@@ -1,0 +1,10 @@
+R1: The product shall be easy for customers with novice skills on the  Internet to purchase and watch streaming movies.  Customers should be able to purchase and watch a pre-determined movie in under 3 minutes.
+R2: The product shall use symbols and words that are naturally understandable by users familiar with websites
+R3: The website will use standard Internet conventions when interacting with the user.
+R4:  Any interface between a user and the automated system shall have a maximum response time of 5 seconds  unless noted by an exception below.
+R5:  When purchasing a streaming movie or pre-paid card via credit card  the processing time should have a maximum response time of 15 seconds.
+R6:  When streaming a movie  the buffering time should take no longer than 10 seconds (plus any latency on the user�s connection.)
+R7:  While streaming a movie  buffering should only occur if there is latency in the user�s connection.
+R8:  All credit card information will be secured on the server  and only accessible by authorized Izogn administrators.  Information will be encrypted in the database.
+R9:  The website shall be available for use 24 hours per day  365 days per year.
+R10: The website shall achieve 99.5% up time.

@@ -1,0 +1,10 @@
+R1: IzognMovies shall meet the licensing requirements set forth by the appropriate organizations in order to stream African movies.
+R2: The website will comply with W3C standards.
+R3: The PHP code will comply with PEAR standards.
+R4:  The website will allow customers to search for movies by title  actor  or director.
+R5:  viewing a movie details  the website will display the movies description  actor  and director entered in by the administrator.
+R6:  Website shall request  and authorize credit card payment before allowing a user to stream a movie.
+R7:  shall be able to stream purchased movie via Windows Media Player  for up to 2 days aftere purchase date.
+R8: Website shall allow customers to browse movies by categories entered in by izogn administrator.
+R9: Website shall allow customers to view reviews of selected movies by other customers.
+R10: Website shall allow customers to add their own movie review for a selected movie.

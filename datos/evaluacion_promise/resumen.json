@@ -1,0 +1,378 @@
+{
+  "fuente": "tera-PROMISE NFR / Cleland-Huang (2007)",
+  "fuente_url": "https://raw.githubusercontent.com/AleksandarMitrevski/se-requirements-classification/master/0-datasets/tera-PROMISE%20NFR/nfr.arff",
+  "licencia": "CC BY-SA 3.0 (según cabecera ARFF)",
+  "total_requisitos": 625,
+  "total_lotes": 70,
+  "tamano_maximo_lote": 10,
+  "agrupacion": "sin mezclar proyectos, orden original",
+  "conteo_etiquetas": {
+    "A": 21,
+    "F": 255,
+    "FT": 10,
+    "L": 13,
+    "LF": 38,
+    "MN": 17,
+    "O": 62,
+    "PE": 54,
+    "PO": 1,
+    "SC": 21,
+    "SE": 66,
+    "US": 67
+  },
+  "lotes": [
+    {
+      "caso": "promise_p01_lote_001",
+      "proyecto": "1",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p01_lote_002",
+      "proyecto": "1",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p01_lote_003",
+      "proyecto": "1",
+      "cantidad": 8
+    },
+    {
+      "caso": "promise_p02_lote_001",
+      "proyecto": "2",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p02_lote_002",
+      "proyecto": "2",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p02_lote_003",
+      "proyecto": "2",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p02_lote_004",
+      "proyecto": "2",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p03_lote_001",
+      "proyecto": "3",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p03_lote_002",
+      "proyecto": "3",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p03_lote_003",
+      "proyecto": "3",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p03_lote_004",
+      "proyecto": "3",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p03_lote_005",
+      "proyecto": "3",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p03_lote_006",
+      "proyecto": "3",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p03_lote_007",
+      "proyecto": "3",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p03_lote_008",
+      "proyecto": "3",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p04_lote_001",
+      "proyecto": "4",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p04_lote_002",
+      "proyecto": "4",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p04_lote_003",
+      "proyecto": "4",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p04_lote_004",
+      "proyecto": "4",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p04_lote_005",
+      "proyecto": "4",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p04_lote_006",
+      "proyecto": "4",
+      "cantidad": 5
+    },
+    {
+      "caso": "promise_p05_lote_001",
+      "proyecto": "5",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p05_lote_002",
+      "proyecto": "5",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p05_lote_003",
+      "proyecto": "5",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p05_lote_004",
+      "proyecto": "5",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p05_lote_005",
+      "proyecto": "5",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p05_lote_006",
+      "proyecto": "5",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p05_lote_007",
+      "proyecto": "5",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p05_lote_008",
+      "proyecto": "5",
+      "cantidad": 3
+    },
+    {
+      "caso": "promise_p06_lote_001",
+      "proyecto": "6",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p06_lote_002",
+      "proyecto": "6",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p06_lote_003",
+      "proyecto": "6",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p06_lote_004",
+      "proyecto": "6",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p06_lote_005",
+      "proyecto": "6",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p06_lote_006",
+      "proyecto": "6",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p06_lote_007",
+      "proyecto": "6",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p06_lote_008",
+      "proyecto": "6",
+      "cantidad": 4
+    },
+    {
+      "caso": "promise_p07_lote_001",
+      "proyecto": "7",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p07_lote_002",
+      "proyecto": "7",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p07_lote_003",
+      "proyecto": "7",
+      "cantidad": 3
+    },
+    {
+      "caso": "promise_p08_lote_001",
+      "proyecto": "8",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p08_lote_002",
+      "proyecto": "8",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p08_lote_003",
+      "proyecto": "8",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p08_lote_004",
+      "proyecto": "8",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p08_lote_005",
+      "proyecto": "8",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p08_lote_006",
+      "proyecto": "8",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p08_lote_007",
+      "proyecto": "8",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p08_lote_008",
+      "proyecto": "8",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p08_lote_009",
+      "proyecto": "8",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p08_lote_010",
+      "proyecto": "8",
+      "cantidad": 3
+    },
+    {
+      "caso": "promise_p09_lote_001",
+      "proyecto": "9",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p09_lote_002",
+      "proyecto": "9",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p09_lote_003",
+      "proyecto": "9",
+      "cantidad": 4
+    },
+    {
+      "caso": "promise_p10_lote_001",
+      "proyecto": "10",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p10_lote_002",
+      "proyecto": "10",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p10_lote_003",
+      "proyecto": "10",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p10_lote_004",
+      "proyecto": "10",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p10_lote_005",
+      "proyecto": "10",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p10_lote_006",
+      "proyecto": "10",
+      "cantidad": 3
+    },
+    {
+      "caso": "promise_p11_lote_001",
+      "proyecto": "11",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p11_lote_002",
+      "proyecto": "11",
+      "cantidad": 3
+    },
+    {
+      "caso": "promise_p12_lote_001",
+      "proyecto": "12",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p12_lote_002",
+      "proyecto": "12",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p12_lote_003",
+      "proyecto": "12",
+      "cantidad": 2
+    },
+    {
+      "caso": "promise_p13_lote_001",
+      "proyecto": "13",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p13_lote_002",
+      "proyecto": "13",
+      "cantidad": 9
+    },
+    {
+      "caso": "promise_p14_lote_001",
+      "proyecto": "14",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p14_lote_002",
+      "proyecto": "14",
+      "cantidad": 6
+    },
+    {
+      "caso": "promise_p15_lote_001",
+      "proyecto": "15",
+      "cantidad": 10
+    },
+    {
+      "caso": "promise_p15_lote_002",
+      "proyecto": "15",
+      "cantidad": 2
+    }
+  ],
+  "advertencia": "No copiar referencias/etiquetas en los prompts: solo entradas/*.txt",
+  "sha256_archivo_origen": "3d93f83641b76553ddce828c3f80e8c2b70269e51044046ec08b931383dc6c15",
+  "origen_usado": "https://raw.githubusercontent.com/AleksandarMitrevski/se-requirements-classification/master/0-datasets/tera-PROMISE%20NFR/nfr.arff"
+}

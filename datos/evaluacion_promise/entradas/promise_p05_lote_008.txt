@@ -1,0 +1,3 @@
+R1: The ratings shall include categories for attempted use of recycled parts and actual use of recycled parts
+R2: The user shall select to save the preferred repair facility ratings.
+R3: The preferred repair facility ratings shall be saved by the system.

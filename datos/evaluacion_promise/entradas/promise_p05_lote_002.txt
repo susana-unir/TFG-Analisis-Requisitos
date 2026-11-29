@@ -1,0 +1,10 @@
+R1: Users shall feel satisfied using the product.  85% of all users will be satisfied with the product.
+R2: The product shall be easy to learn by Adjusters and Collision Estimators.  The product shall be learned with two days onsite training
+R3: The user shall easily locate instructions while using the product.  User help can be found within 90% of the system.
+R4: The search for recycled parts shall take no longer than 15 seconds.  The search results shall be returned in under 15 seconds.
+R5: The search for the preferred repair facility shall take no longer than 8 seconds.  The preferred repair facility is returned within 8 seconds
+R6: The recycled parts audit report shall be returned to the user within 10 seconds.  The audit report shall be returned within 10 seconds.
+R7: The preferred repair facility ratings shall be saved within 5 seconds. The save shall occur within 5 seconds.
+R8: The product shall adhere to the corporate online availability schedule.  The application is brought down only within 98% of the scheduled outages per the availability schedule.
+R9: The product shall achieve a 98% uptime. The product shall not fail more than 2% of the available online time.
+R10: The product shall be able to handle up to 1500 simultaneous users. The system shall perform with 1500 users as a time.

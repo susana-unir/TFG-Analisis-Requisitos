@@ -1,0 +1,10 @@
+R1: The system shall be available for use between the hours of 8am and 6pm.
+R2: The system shall achieve 95% up time.
+R3: system shall be able to handle all of the user requests/usage during business hours.
+R4: The system shall cater to 10 simultaneous users from 9am to 5pm.
+R5: The system shall be capable of processing 100% of nursing students and their classes for the next 10 years.
+R6: The system shall be expected to manage the nursing program curriculum and class/clinical scheduling for a minimum of 5 years.
+R7: The system shall able to operate within a business office environment typical of the Nursing Department at DePaul University.
+R8: The system shall be used within the specifications defined by the computers used by the Program Administrators/Nursing Staff Members.
+R9: The system shall operate within the Windows XP Professional operating system.
+R10: The system shall interface with CampusConnect�s central server

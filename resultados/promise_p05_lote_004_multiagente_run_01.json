@@ -1,0 +1,110 @@
+{
+    "caso": "promise_p05_lote_004",
+    "arquitectura": "multiagente",
+    "modelo": "llama3.2:3b",
+    "temperatura": 0.2,
+    "run": 1,
+    "tiempo_ejecucion_segundos": 194.46,
+    "resultado": {
+        "requisitos": [
+            {
+                "id": "R1",
+                "texto": "Solo datos válidos deben ser ingresados en el sistema. No se deben ingresar datos inválidos en el sistema.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R1",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La expresión 'datos inválidos' no está claramente definida en el requisito."
+                    }
+                ]
+            },
+            {
+                "id": "R2",
+                "texto": "Una compañía de seguros no podrá ver los datos de reclamaciones de otra compañía de seguros.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": []
+            },
+            {
+                "id": "R3",
+                "texto": "El producto debe estar libre de virus informáticos.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "seguridad",
+                "problemas": []
+            },
+            {
+                "id": "R4",
+                "texto": "El sistema debe prevenir ataques maliciosos, incluyendo denegación de servicio.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "seguridad",
+                "problemas": []
+            },
+            {
+                "id": "R5",
+                "texto": "El producto debe cumplir con la Ley Sarbanes-Oxley.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "compliance",
+                "problemas": []
+            },
+            {
+                "id": "R6",
+                "texto": "El producto debe cumplir con las estadísticas relacionadas con el uso de partes recicladas.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "sostenibilidad",
+                "problemas": []
+            },
+            {
+                "id": "R7",
+                "texto": "El producto debe cumplir con las regulaciones de la industria de la seguros respecto a la procesamiento de reclamaciones.",
+                "tipo": "no funcional",
+                "categoria_no_funcional": "compliance",
+                "problemas": []
+            },
+            {
+                "id": "R8",
+                "texto": "El usuario debe buscar el centro de reparación preferido utilizando la ubicación del vehículo y el radio en millas.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R8",
+                        "tipo": "ambigüedad",
+                        "descripcion": "La ubicación del vehículo se describe con términos vagos (ubicación del vehículo y radio en millas) que no están claramente definidos."
+                    }
+                ]
+            },
+            {
+                "id": "R9",
+                "texto": "Los datos del vehículo deben incluir el año, marca y modelo del vehículo.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": []
+            },
+            {
+                "id": "R10",
+                "texto": "La ubicación del vehículo debe incluir la dirección de la calle, la ciudad, el estado y el código postal.",
+                "tipo": "funcional",
+                "categoria_no_funcional": null,
+                "problemas": [
+                    {
+                        "requisito": "R10",
+                        "tipo": "incompleto",
+                        "descripcion": "La ubicación del vehículo se describe con información parcial (dirección de la calle, ciudad, estado y código postal) que no incluye la dirección completa."
+                    }
+                ]
+            }
+        ],
+        "problemas_entre_requisitos": [
+            {
+                "tipo": "duplicidad",
+                "requisitos": [
+                    "R3",
+                    "R4"
+                ],
+                "descripcion": "Ambos requisitos expresan la misma obligación de proteger el sistema contra ataques maliciosos y prevenir denegaciones de servicio."
+            }
+        ]
+    }
+}

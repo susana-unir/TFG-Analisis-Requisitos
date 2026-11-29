@@ -1,0 +1,10 @@
+R1: Each team owner will need to use a username and password in order to be authenticated to reach the team owner�s page
+R2: The Commissioner will be the only authorized user per league to adjust league settings.
+R3: Each page shall contain a navigation menu which shows the index into which the current page is contained.
+R4: Each page shall contain a similar format with action items in one location and navigation buttons in a different location.
+R5: The message board shall contain the 5 most recently posted messages on the league page. The messages will contain up to the first 150 characters of the message.
+R6: 	A new user shall be able to navigate through the league and team pages within 30 seconds of reaching the start-up page.
+R7:  	Users shall be able to reach the �add�  �drop�  and �trade player� pages with one click from the team owner�s page.
+R8: 	Users shall be able to view at least 25 NFL player statistics and points on each page.
+R9: The application shall ask the user to confirm dropping a player or trading a player before performing the action.
+R10: The application shall be able to complete every user transaction within one fourth of a second of receiving the request over the network.

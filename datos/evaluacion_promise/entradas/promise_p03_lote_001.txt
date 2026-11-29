@@ -1,0 +1,10 @@
+R1: The system shall be easy to use by the Program Administrators/Nursing Staff Members.
+R2: All of the users shall be able to use the system after one day of training.
+R3: The system shall help the user avoid making mistakes while scheduling classes and clinicals for the nursing students.
+R4: The number of mistakes noted by the students shall be decreased by 50% in the first year.
+R5: The system shall be intuitive to the Program Administrators/Nursing Staff Members.
+R6: 2 out of 3 Program Administrators/Nursing Staff Members shall successfully be able to use the system to manage the scheduling of classes and clinicals.
+R7: The system shall use symbols and words that are naturally understandable by the user community.
+R8: The verbiage used within the system shall be consistent with Standard English and the terminology of the national Nursing Community.
+R9: Staff members shall be able to complete a set of tasks in a timely manner.
+R10: The response time of general student management tasks shall take no longer than 5 seconds and the response time of schedule generation shall take no longer than 30 seconds.

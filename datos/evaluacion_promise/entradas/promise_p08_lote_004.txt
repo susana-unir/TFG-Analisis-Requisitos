@@ -1,0 +1,10 @@
+R1:  All movies shall be streamed on demand  at any time of the day.
+R2: The website shall continue to operate if the streaming server goes down.
+R3: The website shall continue to operate if the payment gateway goes down.
+R4: The streaming server will support 50 simultaneous streaming connections.
+R5: The streaming server will support a maximum of 700 movies; new servers can be added to support more movies.
+R6:  The server will support a maximum of 1 000 simultaneous users.
+R7:  The website shall be capable of supporting 100 000 customers.
+R8: The product shall be expected to operate within the maximum maintenance budget for a minimum of 2 years.
+R9: All aspects of the website shall be accessed by a web browser over the Internet.
+R10: The same hardware supporting the current website will be used to support the new system.

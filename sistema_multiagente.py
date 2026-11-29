@@ -5,6 +5,7 @@ import json
 import html
 import time
 from pathlib import Path
+import argparse
 
 URL_OLLAMA = "http://localhost:11434/api/generate"
 MODELO = "llama3.2:3b"
@@ -1534,9 +1535,21 @@ sistema = grafo.compile()
 # Caso de prueba
 # --------------------------------------------------
 
-ruta_caso = Path(
-    "datos/caso_prueba_04.txt"
+parser = argparse.ArgumentParser()
+
+parser.add_argument(
+    "archivo",
+    nargs="?",
+    default="datos/caso_prueba_04.txt",
+    help="Ruta del archivo de requisitos"
 )
+
+args = parser.parse_args()
+
+ruta_caso = Path(args.archivo)
+
+if not ruta_caso.is_file():
+    parser.error(f"No existe el archivo: {ruta_caso}")
 
 texto_caso = ruta_caso.read_text(
     encoding="utf-8"

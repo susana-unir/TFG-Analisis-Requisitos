@@ -1,0 +1,10 @@
+R1: System shall let administrators generate unique pre-paid pins in under 2 minutes and generate an Excel file with the generated PINs.
+R2: The website shall be attractive to all audiences.  The website shall appear to be fun and the colors should be bright and vibrant.
+R3:  The website should have an African feel  but should not alienate non-Africans.  The website should use animation on pages which are describing the services  to grab the users attention and encourage them to sign up.
+R4:  The website design should be modern  clean  and concise.
+R5: The product should be able to be used by 90% of novice users on the Internet.
+R6:  Users should only have to navigate through a maximum of 4 pages  to create an account with the website.
+R7: Users should be able to access their streaming movies in under 2 clicks after logging into the website.
+R8: An anonymous survey will show that 70% of customers are comfortable purchasing streaming movies after 2 weeks using the website.
+R9: An anonymous survey will show that 95% of customers are comfortable using and purchasing pre-paid cards after a month of using the system.
+R10: The product shall retain the customer�s buying preferences and information.

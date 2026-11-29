@@ -1,0 +1,8 @@
+R1: The system shall allow modification of the display.
+R2: The system shall offer a display of all the Events in the exercise.
+R3: The system shall filter data by: Venues and Key Events.
+R4: The system shall allow a user to define the time segments
+R5: The system shall display the local and exercise time in separate clocks
+R6: The system shall offer the ability to pause and resume the refresh of data.
+R7: The system shall provide charts for the Activity or Event actual versus assumed time.
+R8: The system shall provide a history report of changes made to the Activity or Event data

@@ -1,0 +1,4 @@
+R1: The product shall be able to send meeting notifications via different kinds of end-user specified methods.
+R2: The product shall have a customizable Look and Feel.
+R3: The product shall have an intuitive user interface.
+R4: The product will display an available status for unreserved conference rooms.

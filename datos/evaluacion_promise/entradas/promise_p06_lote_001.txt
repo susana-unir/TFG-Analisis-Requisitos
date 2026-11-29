@@ -1,0 +1,10 @@
+R1:  The product must work with most database management systems (DBMS) on the market  whether the DBMS is colocated with the product on the same machine or is located on a different machine on the computer network.
+R2: The product will function alongside server software on any operating system where the Java runtime can be installed.
+R3: The product will require collaboration with a database management system (DBMS).  The DBMS may be located on the same machine as the product or on a separate machine residing on the same computer network.
+R4:  The product must make use of web/application server technology.  Open source examples include Apache web server  Tomcat  and the JBoss application server.
+R5:  A database management system such as Oracle  DB2  MySql or HSQL will need to be integrated with the product.
+R6:  The product�s Look and Feel shall be able to incorporate aspects of the customer�s organization such as logo  branding  and identity
+R7: The product shall have a conservative and professional appearance.
+R8: The product shall make the users want to use it. 80% of the users surveyed report they are regularly using the product after the first 2 weeks post-launch.
+R9: The product shall be easy to use. 90% of users will be able to successfully reserve a conference room within 5 minutes of product use.
+R10: The product shall give users feedback when necessary. 80% of the users surveyed report that the product accurately confirms their actions.
